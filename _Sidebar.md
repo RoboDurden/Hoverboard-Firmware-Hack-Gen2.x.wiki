@@ -1,6 +1,6 @@
 **SWD Flasher**
 * St Link V2
-  * Converted to J-Link
+  * [Convert to J-Link](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Converting-St-Link-V2-to-J%E2%80%90LInk)
 * ESP8266
 * ESP32
 * CH552
