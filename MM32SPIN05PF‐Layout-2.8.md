@@ -1,5 +1,7 @@
-This is a Work in Progress
-##Resources
+> [!WARNING]
+> Warning: This is a work in progress!
+
+## Resources
 * [Layout 2.8 Discussion](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/22)
 * [Layout 2.8 Images](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/Schematics_2.8)
 
@@ -38,15 +40,15 @@ By default the MM32SPIN05PF mcu is not included as a built in target with PYOCD.
 
 ### Erasing MM32spin05pf board
 1. Connect chip mcu NREST pin to ground
-1.1 If using a St Link V2 don't connect the nrst to stlink because the rst on stlink v2 is for stm8 only
+     * If using a St Link V2 don't connect the nrst to stlink because the rst on stlink v2 is for stm8 only
 2. ```pyocd erase -t mm32spin05pf --chip```
 3. Quickly disconnect NREST from ground
-3.1 If you see "Timed out waiting for core to halt after reset (state is RESET) [cortex_m]" you didn't pull the NREST to ground connection quick enough.
+    * If you see "Timed out waiting for core to halt after reset (state is RESET) [cortex_m]" you didn't pull the NREST to ground connection quick enough.
 
 ### Flashing MM32spin05pf board
 1. Connect chip mcu NREST pin to ground
-1.1 If using a St Link V2 don't connect the nrst to stlink because the rst on stlink v2 is for stm8 only
-2.1 ```pyocd flash -t mm32spin05pf c:\blink.hex``` 
-2.1.1 ```pyocd flash -t mm32spin05pf file location```
+     * If using a St Link V2 don't connect the nrst to stlink because the rst on stlink v2 is for stm8 only
+2. ```pyocd flash -t mm32spin05pf c:\blink.hex``` 
+      * ```pyocd flash -t mm32spin05pf file location```
 3. Quickly disconnect NREST from ground
-3.1 If you see "Timed out waiting for core to halt after reset (state is RESET) [cortex_m]" you didn't pull the NREST to ground connection quick enough.
+      * If you see "Timed out waiting for core to halt after reset (state is RESET) [cortex_m]" you didn't pull the NREST to ground connection quick enough.
