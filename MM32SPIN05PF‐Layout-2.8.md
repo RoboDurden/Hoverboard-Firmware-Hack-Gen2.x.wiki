@@ -19,7 +19,7 @@ PCB |   |   |   | Pin
 -- | -- | -- | -- | --
 D | SWDIO |   | PA13 | 34
 R | Reset |   | nRST | 7
-C | SWCLK |   | SWCLK | 37
+C | SWCLK |   | PA14 | 37
 3.3 | VCC |   | VDDA | 9
 G | Ground |   | VSSA | 8
 
