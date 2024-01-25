@@ -21,10 +21,15 @@
   * Layout 2.11 (C8T6)
   * Layout 2.12
   * Layout 2.13 (C8T6)
+  * Layout 2.15 (C8T6)
+  * Layout 2.16 (C8T6)
+  * Layout 2.18
 * GD32F130C6
   * Layout 2.5
   * Layout 2.6.1 (C6T6)
   * Layout 2.14 (C6T6)
+  * Layout 2.17 (C6T6)
+  * Layout 2.19 (C6T6)
 * GD32F130K8
   * Layout 2.2
 * GD32E230C8T6
