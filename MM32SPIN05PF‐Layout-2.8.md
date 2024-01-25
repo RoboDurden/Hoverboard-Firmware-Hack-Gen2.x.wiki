@@ -4,6 +4,8 @@ This is a Work in Progress
 * [Layout 2.8 Images](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/Schematics_2.8)
 
 ## SWD Header Pins
+![swd-mm32](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/b99f505a-c5ee-46e8-88f4-f837e22c8684)
+
 ## PYOCD
 ### Adding MM32spin05pf board
 By default the MM32SPIN05PF mcu is not included as a built in target with PYOCD. Don’t be worried though adding the board is easy, as someone else has already built the necessary files.
