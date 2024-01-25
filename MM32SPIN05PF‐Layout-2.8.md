@@ -6,6 +6,34 @@ This is a Work in Progress
 ## SWD Header Pins
 ![swd-mm32](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/b99f505a-c5ee-46e8-88f4-f837e22c8684)
 
+## SWD Header Pins
+We will need to solder on some header pins to the SWD connections the PCB.
+* Once the SWDIO programming header pins have been soldered, check your work.
+* Verify continuity with your voltmeter between the header pins and the following MCU pins
+ * Hint: Using a sewing needle can help to accurately contact the small pins on the MCU
+
+<b style="font-weight:normal;" id="docs-internal-guid-94b4a0f7-7fff-a0c6-d211-1f8cd91c81f8"><div dir="ltr" style="margin-left:36pt;" align="left">
+PCB |   |   |   | Pin
+D | SWDIO |   | PA13 | 34
+R | Reset |   | nRST | 7
+C | SWCLK |   | SWCLK | 37
+3.3 | VCC |   | VDDA | 9
+G | Ground |   | VSSA | 8
+
+</div></b>
+![](<b style="font-weight:normal;" id="docs-internal-guid-94b4a0f7-7fff-a0c6-d211-1f8cd91c81f8"><div dir="ltr" style="margin-left:36pt;" align="left">
+PCB |   |   |   | Pin
+-- | -- | -- | -- | --
+D | SWDIO |   | PA13 | 34
+R | Reset |   | nRST | 7
+C | SWCLK |   | SWCLK | 37
+3.3 | VCC |   | VDDA | 9
+G | Ground |   | VSSA | 8
+
+</div></b>)
+
+![](https://private-user-images.githubusercontent.com/60077676/279855382-826c5891-f24c-4f7f-8b16-407860a8d7a9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDYxNjEzODMsIm5iZiI6MTcwNjE2MTA4MywicGF0aCI6Ii82MDA3NzY3Ni8yNzk4NTUzODItODI2YzU4OTEtZjI0Yy00ZjdmLThiMTYtNDA3ODYwYThkN2E5LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAxMjUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMTI1VDA1MzgwM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWMwNjc1YTQ0ZjEyZTk3NGQ3N2Q4OTcwYTFmY2RiZDQ2NWRlMTBiMDRmMzFjOGFjYTFmMDM3ZGRmMWRhMzA0ZjUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.Pp2MR73sOWF-GWhqDGbWP6mZRHGZ1IDL-lV4bCQ6F3o)
+
 ## PYOCD
 ### Adding MM32spin05pf board
 By default the MM32SPIN05PF mcu is not included as a built in target with PYOCD. Don’t be worried though adding the board is easy, as someone else has already built the necessary files.
