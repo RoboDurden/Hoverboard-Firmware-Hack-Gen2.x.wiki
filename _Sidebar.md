@@ -2,8 +2,8 @@
 * St Link V2
   * [Convert to J-Link](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Converting-St-Link-V2-to-J%E2%80%90LInk)
 * [ESP8266](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/ESP8266-as-CMSIS%E2%80%90DAP-link)
-  * USBIP(hard)
-  * ElaphureLink(easy)
+  * [USBIP(hard)](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Using-USPIP-with-ESP%E2%80%90DAP)
+  * [ElaphureLink(easy)](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Using-ElaphureLink-with-ESP%E2%80%90DAP)
 * ESP32
 * CH552
 
