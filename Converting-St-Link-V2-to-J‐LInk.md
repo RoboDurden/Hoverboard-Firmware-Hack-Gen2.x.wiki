@@ -9,10 +9,12 @@ In some instances your generic St Link V2 will not be recognized by Keil or pyoc
 2. In order to convert the generic st link v2, we must modify the following offsets in STLinkReflash.exe 
    *I used a piece of software called [HxD](https://mh-nexus.de/en/downloads.php?product=HxD20) to modify the offsets on my exe file.
 
-2566, 3C, 38
-2567, 40, C0
-26B2, 3C, 38
-26B3, 4A, C0
+| Line  | From | To |
+| ----- | ---- |----|
+| 2566  |  3C  | 38 |
+| 2567  |  40  | C0 |
+| 26B2  |  3C  | 38 |
+| 26B3  |  4A  | C0 |
 
 
 
@@ -22,5 +24,5 @@ In some instances your generic St Link V2 will not be recognized by Keil or pyoc
    * Double clicking InstDrivers.exe
 5. Now in pyocd you should be able to run pyocd list and get result. 
 
-^add Credit to the original github
+Credit to [jamesyOung](https://gist.github.com/jamesy0ung/919ef51fea4631e9dfe0bd26dc85c8f0)
 
