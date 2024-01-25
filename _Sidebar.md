@@ -1,7 +1,9 @@
-**SWDs**
+**SWD Flasher**
 * St Link V2
   * Converted to J-Link
 * ESP8266
+
+**Flash via Serial**
 
 **MCUs**
 * MM32SPIN05PF
