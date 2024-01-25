@@ -2,6 +2,8 @@
 * St Link V2
   * Converted to J-Link
 * ESP8266
+* ESP32
+* CH552
 
 **Flash via Serial**
 
