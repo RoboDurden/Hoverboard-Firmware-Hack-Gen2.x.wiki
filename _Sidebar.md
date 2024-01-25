@@ -1,4 +1,32 @@
+**SWDs**
+* St Link V2
+  * Converted to J-Link
+* ESP8266
+
 **MCUs**
 * MM32SPIN05PF
   * [Layout 2.8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/MM32SPIN05PF%E2%80%90Layout-2.8)
+* GD32F130C8
+  * Layout 2.0
+  * Layout 2.3
+  * Layout 2.4
+  * Layout 2.10
+  * Layout 2.11 (C8T6)
+  * Layout 2.12
+  * Layout 2.13 (C8T6)
+* GD32F130C6
+  * Layout 2.5
+  * Layout 2.6.1 (C6T6)
+  * Layout 2.14 (C6T6)
+* GD32F130K8
+  * Layout 2.2
+* GD32E230C8T6
+  * Layout 2.7
+* GD32F103C6T6
+  * Layout 2.9
+
+
+
+
+
 
