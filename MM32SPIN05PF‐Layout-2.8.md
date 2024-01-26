@@ -100,7 +100,7 @@ By default the MM32SPIN05PF mcu is not included as a built in packs with KEIL. D
 ![Screenshot 2024-01-25 6 51 13 PM](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/60077676/84860d83-5004-4c45-9ec7-b2f72eb8bfa1)
 13. We need update the pins in led.c led.h & main.c
 
-HARDWARE/led.c
+#### HARDWARE/led.c
 Line 43 RCC->AHBENR |= RCC_AHBENR_GPIOA | RCC_AHBENR_GPIOB; to RCC->AHBENR |= RCC_AHBENR_GPIOA | RCC_AHBENR_GPIOD;
 45: GPIOA->CRH &= ~(GPIO_CNF_MODE_MASK << GPIO_CRH_CNF_MODE_15_Pos); to GPIOA->CRH &= ~(GPIO_CNF_MODE_MASK << GPIO_CRH_CNF_MODE_11_Pos)
 46: GPIOA->CRH |= GPIO_CNF_MODE_OUT_PP << GPIO_CRH_CNF_MODE_15_Pos; to GPIOA->CRH |= GPIO_CNF_MODE_OUT_PP << GPIO_CRH_CNF_MODE_11_Pos;
@@ -114,10 +114,10 @@ Line 43 RCC->AHBENR |= RCC_AHBENR_GPIOA | RCC_AHBENR_GPIOB; to RCC->AHBENR |= RC
 58: GPIOB->ODR |= GPIO_ODR_ODR3 | GPIO_ODR_ODR4 | GPIO_ODR_ODR5;  to GPIOD->ODR |= GPIO_ODR_ODR2 | GPIO_ODR_ODR3;              
 63: LED4_OFF(); delete this line we only have 3 leds
 
-USER/main.c
+#### USER/main.c
 48: LED4_TOGGLE(); delete this line we only have 3 leds
 
-led.h
+#### led.h
 1. Double click on the HARDWARE folder from the file prompt select file type "*.h"
 2. Add the file led.h
 3. Update the following lines
