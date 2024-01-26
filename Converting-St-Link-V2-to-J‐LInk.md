@@ -16,7 +16,7 @@ In some instances your generic St Link V2 will not be recognized by Keil or pyoc
 | 26B2  |  3C  | 38 |
 | 26B3  |  4A  | C0 |
 
-
+Or simply just download the [Pre-modified version](https://github.com/jamesy0ung/STM32-BluePill-JLink/blob/5e295fe0d968e008c4f0018f5345d4eacbf35e9d/STLinkReflash.exe)
 
 3. Run STLinkReflash.exe and accept, selecting option 1.
 4. Once you have your device converted to J-Link you will likely need to install the driver.
