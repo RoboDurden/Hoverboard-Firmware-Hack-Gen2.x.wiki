@@ -9,7 +9,7 @@ open a command prompt AS ADMINISTRATOR
 
 type `bcdedit /set nointegritychecks on`
 
-type `bcdedit /set testsigning off`
+type `bcdedit /set testsigning on`
 
 restart your pc
 
