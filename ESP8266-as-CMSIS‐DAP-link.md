@@ -10,7 +10,7 @@ download the flasher for your OS [here](https://github.com/esphome/esphome-flash
 
 run it and select the correct serial port of your esp
 
-2.download [wireless-esp8266-dap](https://github.com/windowsair/wireless-esp8266-dap/releases) and flash it to your esp
+2.download [wireless-esp8266-dap](https://github.com/windowsair/wireless-esp8266-dap/releases) and flash the wireless_esp_dap_full.bin to your esp
 
 3.change your home wifi SSID to `DAP` and password of `12345678`, case matters, the esp will try to connect to it now.
 
