@@ -102,7 +102,8 @@ By default the MM32SPIN05PF mcu is not included as a built in packs with KEIL. D
 
 #### HARDWARE/led.c
 * Replace lines 41-62
-```void LED_Init(void)
+```
+void LED_Init(void)
 {
     RCC->AHBENR |= RCC_AHBENR_GPIOA | RCC_AHBENR_GPIOD;                
 
@@ -123,11 +124,13 @@ By default the MM32SPIN05PF mcu is not included as a built in packs with KEIL. D
     LED2_OFF();
     LED3_OFF();
 
-}```
+}
+```
 
 #### USER/main.c
 * Replace lines 40-52
-```s32 main(void)
+```
+s32 main(void)
 {
     u32 i;
     LED_Init();
@@ -139,13 +142,15 @@ By default the MM32SPIN05PF mcu is not included as a built in packs with KEIL. D
         i = 1000000;
         while(i--);
     }
-}```
+}
+```
 
 #### led.h
 1. Double click on the HARDWARE folder from the file prompt select file type "*.h"
 2. Add the file led.h
 * Replace lines 41-56
-```#define LED1_ON()     GPIOA->BRR=GPIO_BRR_BR11
+```
+#define LED1_ON()     GPIOA->BRR=GPIO_BRR_BR11
 #define LED1_OFF()    GPIOA->BSRR = GPIO_BSRR_BS11
 #define LED1_TOGGLE()  (GPIOA->ODR&GPIO_ODR_ODR11)?(GPIOA->BRR=GPIO_BRR_BR11):(GPIOA->BSRR = GPIO_BSRR_BS11)
 
@@ -156,7 +161,9 @@ By default the MM32SPIN05PF mcu is not included as a built in packs with KEIL. D
 
 #define LED3_ON()   GPIOD->BRR=GPIO_BRR_BR3
 #define LED3_OFF()  GPIOD->BSRR = GPIO_BSRR_BS3
-#define LED3_TOGGLE()  (GPIOD->ODR&GPIO_ODR_ODR3)?(GPIOD->BRR=GPIO_BRR_BR3):(GPIOD->BSRR = GPIO_BSRR_BS3)```
+#define LED3_TOGGLE()  (GPIOD->ODR&GPIO_ODR_ODR3)?(GPIOD->BRR=GPIO_BRR_BR3):(GPIOD->BSRR = GPIO_BSRR_BS3)
+
+```
 
 Save the files
 Build the target Menu Project Build or F7
