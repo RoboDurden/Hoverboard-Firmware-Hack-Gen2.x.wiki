@@ -5,7 +5,7 @@
 * [Layout 2.8 Discussion](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/22)
 * [Layout 2.8 Images](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/Schematics_2.8)
 
-Currently Traced Pins
+## Currently Traced Pins
 Pin | |Description | Comment|
 ---|---|-----------|--------|
 32 | PA11 | Red LED||
@@ -20,7 +20,6 @@ Pin | |Description | Comment|
 ## SWD Header Pins
 ![swd-mm32](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/b99f505a-c5ee-46e8-88f4-f837e22c8684)
 
-## SWD Header Pins
 We will need to solder on some header pins to the SWD connections the PCB.
 * Once the SWDIO programming header pins have been soldered, check your work.
 * Verify continuity with your voltmeter between the header pins and the following MCU pins
