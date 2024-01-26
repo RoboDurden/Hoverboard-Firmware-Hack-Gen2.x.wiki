@@ -8,7 +8,7 @@
 
 **Flash via Serial**
 
-**Auto Detect Pins**
+[**Auto Detect Pins**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/AutoDetect-Pins)
 
 **MCUs**
 * MM32SPIN05PF
