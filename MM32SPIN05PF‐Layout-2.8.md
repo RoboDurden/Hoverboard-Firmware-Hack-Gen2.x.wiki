@@ -175,6 +175,6 @@ I get issues on startup_mm32spin06xx_s_keil.s on line 101 "LDR     R0, =__initia
 
 If you don't run in debugging issue you should be able to disconnect the usb connect your baord to power press the power button, and hopefully you LED daughter board lights up.
 
-If you know why I am getting errors on like 101 and beyond please let me know.
+If you know why I am getting errors on line 101 and beyond please let me know.
 
 
