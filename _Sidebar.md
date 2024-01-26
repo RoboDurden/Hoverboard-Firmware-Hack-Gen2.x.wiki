@@ -7,9 +7,9 @@
 * CH552
 
 **SWD FLashing**
-*Flash via Keil
-*Flash via PYocd
-*Flash via Serial
+* Flash via Keil
+* Flash via PYocd
+* Flash via Serial
 
 [**Auto Detect Pins**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/AutoDetect-Pins)
 
