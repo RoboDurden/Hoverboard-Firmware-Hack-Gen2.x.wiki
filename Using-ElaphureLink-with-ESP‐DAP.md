@@ -2,7 +2,7 @@ you have taken the easy route
 
 ofcourse it comes at some cost: elaphurelink is for keil only, thus is not able to unlock a locked mcu.
 
-1. download elaphurelink [here](https://github.com/windowsair/elaphureLink/releases)
+1.download elaphurelink [here](https://github.com/windowsair/elaphureLink/releases)
 
 2.run `elaphureLink.Wpf.exe`
 
