@@ -98,11 +98,51 @@ By default the MM32SPIN05PF mcu is not included as a built in packs with KEIL. D
 11. On the Debug tab you will select you SWD programmer
 12. Click Settings and make sure you have a device in the SW Device section
 ![Screenshot 2024-01-25 6 51 13 PM](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/60077676/84860d83-5004-4c45-9ec7-b2f72eb8bfa1)
+13. We need update the pins in led.c led.h & main.c
 
+HARDWARE/led.c
+Line 43 RCC->AHBENR |= RCC_AHBENR_GPIOA | RCC_AHBENR_GPIOB; to RCC->AHBENR |= RCC_AHBENR_GPIOA | RCC_AHBENR_GPIOD;
+45: GPIOA->CRH &= ~(GPIO_CNF_MODE_MASK << GPIO_CRH_CNF_MODE_15_Pos); to GPIOA->CRH &= ~(GPIO_CNF_MODE_MASK << GPIO_CRH_CNF_MODE_11_Pos)
+46: GPIOA->CRH |= GPIO_CNF_MODE_OUT_PP << GPIO_CRH_CNF_MODE_15_Pos; to GPIOA->CRH |= GPIO_CNF_MODE_OUT_PP << GPIO_CRH_CNF_MODE_11_Pos;
+48: GPIOA->ODR |= GPIO_ODR_ODR15; to GPIOA->ODR |= GPIO_ODR_ODR11;                                     
+51: GPIOB->CRL &= ~((GPIO_CNF_MODE_MASK << GPIO_CRL_CNF_MODE_3_Pos) | \ to GPIOD->CRL &= ~((GPIO_CNF_MODE_MASK << GPIO_CRL_CNF_MODE_2_Pos) | \
+52: (GPIO_CNF_MODE_MASK << GPIO_CRL_CNF_MODE_4_Pos) | \ to (GPIO_CNF_MODE_MASK << GPIO_CRL_CNF_MODE_3_Pos) );
+53: (GPIO_CNF_MODE_MASK << GPIO_CRL_CNF_MODE_5_Pos) ); delete this line
+54: GPIOB->CRL |=  ((GPIO_CNF_MODE_OUT_PP << GPIO_CRL_CNF_MODE_3_Pos) | \ to GPIOD->CRL |=  ((GPIO_CNF_MODE_OUT_PP << GPIO_CRL_CNF_MODE_2_Pos) |
+55: (GPIO_CNF_MODE_OUT_PP << GPIO_CRL_CNF_MODE_4_Pos) | \ to (GPIO_CNF_MODE_OUT_PP << GPIO_CRL_CNF_MODE_3_Pos) );
+56:(GPIO_CNF_MODE_OUT_PP << GPIO_CRL_CNF_MODE_5_Pos) ); delete this line
+58: GPIOB->ODR |= GPIO_ODR_ODR3 | GPIO_ODR_ODR4 | GPIO_ODR_ODR5;  to GPIOD->ODR |= GPIO_ODR_ODR2 | GPIO_ODR_ODR3;              
+63: LED4_OFF(); delete this line we only have 3 leds
 
+USER/main.c
+48: LED4_TOGGLE(); delete this line we only have 3 leds
 
+led.h
+1. Double click on the HARDWARE folder from the file prompt select file type "*.h"
+2. Add the file led.h
+3. Update the following lines
+41: #define LED1_ON()     GPIOA->BRR=GPIO_BRR_BR15// PA15 to #define LED1_ON()     GPIOA->BRR=GPIO_BRR_BR11
+42: #define LED1_OFF()    GPIOA->BSRR = GPIO_BSRR_BS15// PA15 to #define LED1_OFF()    GPIOA->BSRR = GPIO_BSRR_BS11
+43: #define LED1_TOGGLE()  (GPIOA->ODR&GPIO_ODR_ODR15)?(GPIOA->BRR=GPIO_BRR_BR15):(GPIOA->BSRR = GPIO_BSRR_BS15) to #define LED1_TOGGLE()  (GPIOA->ODR&GPIO_ODR_ODR11)?(GPIOA->BRR=GPIO_BRR_BR11):(GPIOA->BSRR = GPIO_BSRR_BS11)
+46: #define LED2_ON()   GPIOB->BRR=GPIO_BRR_BR3// PB3 to #define LED2_ON()   GPIOD->BRR=GPIO_BRR_BR2
+47: #define LED2_OFF()  GPIOB->BSRR = GPIO_BSRR_BS3// PB3 to #define LED2_OFF()  GPIOD->BSRR = GPIO_BSRR_BS2
+48: #define LED2_TOGGLE()  (GPIOB->ODR&GPIO_ODR_ODR3)?(GPIOB->BRR=GPIO_BRR_BR3):(GPIOB->BSRR = GPIO_BSRR_BS3) to #define LED2_TOGGLE()  (GPIOD->ODR&GPIO_ODR_ODR2)?(GPIOD->BRR=GPIO_BRR_BR2):(GPIOD->BSRR = GPIO_BSRR_BS2)
+50: #define LED3_ON()   GPIOB->BRR=GPIO_BRR_BR4// PB4 to #define LED3_ON()   GPIOD->BRR=GPIO_BRR_BR3
+51: #define LED3_OFF()  GPIOB->BSRR = GPIO_BSRR_BS4// PB4 to #define LED3_OFF()  GPIOD->BSRR = GPIO_BSRR_BS3
+52: #define LED3_TOGGLE()  (GPIOB->ODR&GPIO_ODR_ODR4)?(GPIOB->BRR=GPIO_BRR_BR4):(GPIOB->BSRR = GPIO_BSRR_BS4) to #define LED3_TOGGLE()  (GPIOD->ODR&GPIO_ODR_ODR3)?(GPIOD->BRR=GPIO_BRR_BR3):(GPIOD->BSRR = GPIO_BSRR_BS3)
 
+Remove lines 54, 55, & 56
 
+Save the files
+Build the target Menu Project Build or F7
+Check for errors
+Flash/Download the hex to your mcu Menu Flash Download or F8
+Click on the debug menu
+I get issues on startup_mm32spin06xx_s_keil.s on line 101 "LDR     R0, =__initial_sp"
+![image](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/60077676/ff3c9512-b78d-4171-bdde-90add6d877bf)
 
+If you don't run in debugging issue you should be able to disconnect the usb connect your baord to power press the power button, and hopefully you LED daughter board lights up.
+
+If you know why I am getting errors on like 101 and beyond please let me know.
 
 
