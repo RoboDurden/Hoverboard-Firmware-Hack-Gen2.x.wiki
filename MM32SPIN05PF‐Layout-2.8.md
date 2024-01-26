@@ -35,9 +35,6 @@ C | SWCLK |   | PA14 | 37
 G | Ground |   | VSSA | 8
 
 
-![](https://private-user-imag
-
-
 ![Screenshot 2024-01-25 5 40 02 PM](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/60077676/d73a3e80-1d01-42f5-8eec-87765e33c237)
 
 
