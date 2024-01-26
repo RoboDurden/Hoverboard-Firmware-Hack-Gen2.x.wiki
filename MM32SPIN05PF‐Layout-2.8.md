@@ -5,6 +5,18 @@
 * [Layout 2.8 Discussion](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/22)
 * [Layout 2.8 Images](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/Schematics_2.8)
 
+Currently Traced Pins
+Pin | |Description | Comment|
+---|---|-----------|--------|
+32 | PA11 | Red LED||
+35 | PD2  |Green LED||
+36 | PD3  |Blue LED|unpopulated|
+34 | PA13 | SWDIO | |
+7  | nRST | Reset | |
+37 | PA14 | SWCLK ||
+9 | VDDA | VCC | 3.3V|
+8 | VSSA | Ground ||
+
 ## SWD Header Pins
 ![swd-mm32](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/b99f505a-c5ee-46e8-88f4-f837e22c8684)
 
@@ -54,3 +66,17 @@ By default the MM32SPIN05PF mcu is not included as a built in target with PYOCD.
       * ```pyocd flash -t mm32spin05pf file location```
 3. Quickly disconnect NREST from ground
       * If you see "Timed out waiting for core to halt after reset (state is RESET) [cortex_m]" you didn't pull the NREST to ground connection quick enough.
+
+## KEIL
+### Adding MM32spin05pf board
+By default the MM32SPIN05PF mcu is not included as a built in packs with KEIL. Don’t be worried though adding the board is easy, as someone else has already built the necessary files.
+
+1. Installing the MM32SPIN05PF pack in Keil
+2. Inside Keil open the [Pack Installer](https://developer.arm.com/documentation/101407/0539/Creating-Applications/Software-Components/Pack-Installer?lang=en)
+![Keil Pack Installer](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/60077676/21373a7f-f5dc-4da6-8810-ddeb21c66106)
+
+3. Search for MM32SPIN05PF and install its associated pack 
+4. You can also click on Examples and download any example projects included with the pack.
+5. This usually includes simple projects such as Blink
+![Keil Pack Installer 2](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/60077676/b1d15aef-0880-47c8-99c9-6213e525b6b1)
+
