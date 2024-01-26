@@ -63,6 +63,7 @@ By default the MM32SPIN05PF mcu is not included as a built in target with PYOCD.
      * If using a St Link V2 don't connect the nrst to stlink because the rst on stlink v2 is for stm8 only
 2. ```pyocd flash -t mm32spin05pf c:\blink.hex``` 
       * ```pyocd flash -t mm32spin05pf file location```
+      * A .bin file is also acceptable
 3. Quickly disconnect NREST from ground
       * If you see "Timed out waiting for core to halt after reset (state is RESET) [cortex_m]" you didn't pull the NREST to ground connection quick enough.
 
