@@ -14,7 +14,7 @@
 [**Auto Detect Pins**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/AutoDetect-Pins)
 
 **MCUs**
-* example page
+* [example page](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Example-page-for-creating-new-board-layout)
 * LKS32MC088
 * MM32SPIN06PF
 * MM32SPIN05PF
