@@ -38,11 +38,25 @@ installation method please see [SWD flashing](example.com)
 
 ## connecting serial lines
 
+it is sugested to just use your esp32 for autodetect perpouse, although not necessary, it convert the serial voltage to 3.3v for you
 
+the autodetect packet is sent in plain acsii so if you wanted you can use a USB to serial adapter with baud 19200
 
+the wiring diagram is like this below
 
+idk where i saved the image
 
+## flash repeater software on esp
 
+flash this [firmware](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x-MM32/blob/main/Arduino%20Examples/Autodetect/Autodetect.ino)on esp, you need to build it your self with arduino ide unfortunately
+
+## start autodetect
+
+connect all the led and motor wires like it originaly is to the master board, do not connect the bluetooth module, and connect the esp to masterslave cable like mentioned above, connect the battery connector to the cc power supply, and bridge the power button with a piece of wire, all the led should light up, if not the board is damaged and you can throw it away.
+
+follow the guide in the serial terminal to complate all the steps, if the board automaticly switch off please start over again, please skip the currrentDc test unless the motor is mounted to original housing
+
+copy all the pin configuration after the steps are finished
 
 
 
