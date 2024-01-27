@@ -4,7 +4,7 @@
 * [ESP8266/ESP32](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/ESP8266-as-CMSIS%E2%80%90DAP-link)
   * [USBIP(hard)](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Using-USPIP-with-ESP%E2%80%90DAP)
   * [ElaphureLink(easy)](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Using-ElaphureLink-with-ESP%E2%80%90DAP)
-* CH552
+* [CH552](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/CH552-as-CMSIS%E2%80%90DAP-link)
 
 **SWD FLashing**
 * Flash via Keil
