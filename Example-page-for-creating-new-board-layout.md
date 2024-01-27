@@ -34,6 +34,8 @@ Button  |PA15||
 
 ## extra
 //board spesific things you want to tell us (optional)
-> how to unlock
-> how to install device pack
-> serial pin place
+* how to unlock
+
+* how to install device pack
+
+* serial1 pin connection
