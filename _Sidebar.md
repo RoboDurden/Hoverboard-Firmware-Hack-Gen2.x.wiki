@@ -6,10 +6,13 @@
   * [ElaphureLink(easy)](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Using-ElaphureLink-with-ESP%E2%80%90DAP)
 * [CH552](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/CH552-as-CMSIS%E2%80%90DAP-link)
 
-**SWD FLashing**
+**SWD Flashing**
 * Flash via Keil
 * Flash via PYocd
-* Flash via Serial
+* Flash via StLink Utilities
+* Flash via Stm32 Cube Programmer
+
+**Serial Flashing**
 
 [**Auto Detect Pins**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/AutoDetect-Pins)
 
