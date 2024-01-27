@@ -18,6 +18,16 @@ or if you are using a laptop: enable wifi hotspot with same credentials as above
 
 4.open a terminal and type `ping dap.local`and memorize the ip address of the esp
 
+5.connect the esp to target like below
+
+SWD | ESP
+-- | --
+SWCLK | GPIO14
+SWDIO | GPIO13
+VCC | 3V3
+GND | GND
+
+
 now the esp is ready to go, please choose a way to connect the esp to KEIL for flashing
 
 [hard way](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Using-USPIP-with-ESP%E2%80%90DAP)
