@@ -1,0 +1,1 @@
+**using serial require doing micro soldering to the pin of gd32, please use the swd method if you are not comfortable doing it**
