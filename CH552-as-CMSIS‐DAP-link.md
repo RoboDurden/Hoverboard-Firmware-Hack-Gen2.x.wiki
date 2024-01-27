@@ -14,6 +14,14 @@ if you have a spare CH552 board laying around it is very good for DAPLINK as it 
 
 6.connect the ch552 to target like below
 
+SWD | CH552 
+-- | --
+SWDIO | P1.5
+SWCLK | P1.6
+NRST | P1.7
+TVCC | 3V3
+GND | GND
+
 7.all done
 
 
