@@ -20,33 +20,49 @@
 
 **MCUs**
 * [example page](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Example-page-for-creating-new-board-layout)
-* LKS32MC088
-* MM32SPIN06PF
-* MM32SPIN05PF
-  * [Layout 2.8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/MM32SPIN05PF%E2%80%90Layout-2.8)
-* GD32F130C8
-  * Layout 2.0
-  * Layout 2.3
-  * Layout 2.4
-  * Layout 2.10
-  * Layout 2.11 (C8T6)
-  * Layout 2.12
-  * Layout 2.13 (C8T6)
-  * Layout 2.15 (C8T6)
-  * Layout 2.16 (C8T6)
-  * Layout 2.18
-* GD32F130C6
-  * Layout 2.5
-  * Layout 2.6.1 (C6T6)
-  * Layout 2.14 (C6T6)
-  * Layout 2.17 (C6T6)
-  * Layout 2.19 (C6T6)
-* GD32F130K8
-  * Layout 2.2
-* GD32E230C8T6
-  * Layout 2.7
-* GD32F103C6T6
-  * Layout 2.9
+<details>
+  <summary><b>LKS32MC088</b></summary>
+</details>
+<details>
+  <summary><b>MM32SPIN06PF</b></summary>
+</details>
+<details>
+  <summary><b>M32SPIN05PF</b></summary>
+  <li>[Layout 2.8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/MM32SPIN05PF%E2%80%90Layout-2.8)</li>
+</details>
+<details>
+  <summary> <b>GD32F130C8</b> </summary>
+    <li>Layout 2.0</li>
+  <li>Layout 2.3</li>
+  <li>Layout 2.4</li>
+  <li>Layout 2.10</li>
+  <li>Layout 2.11 (C8T6)</li>
+  <li>Layout 2.12</li>
+  <li>Layout 2.13 (C8T6)</li>
+  <li>Layout 2.15 (C8T6)</li>
+  <li>Layout 2.16 (C8T6)</li>
+  <li>Layout 2.18</li>
+</details>
+<details>
+  <summary><b>GD32F130C6</b></summary>
+   <li>Layout 2.5</li>
+  <li>Layout 2.6.1 (C6T6)</li>
+  <li>Layout 2.14 (C6T6)</li>
+  <li>Layout 2.17 (C6T6)</li>
+  <li>Layout 2.19 (C6T6)</li>
+</details>
+<details>
+  <summary><b>GD32F130K8</b></summary>
+  <li>Layout 2.2</li>
+</details>
+<details>
+  <summary><b>GD32E230C8T6</b></summary>
+  <li>Layout 2.7</li>
+</details>
+<details>
+  <summary><b>GD32F103C6T6</b></summary>
+  <li>Layout 2.9</li>
+</details>
 
 
 
