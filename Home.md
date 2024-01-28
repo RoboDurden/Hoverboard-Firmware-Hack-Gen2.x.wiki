@@ -31,5 +31,26 @@
 
 <details>
   <summary>Currently Unsupported Boards</summary>
+<details open>
+  <summary>Possible Test Candidates</summary>
+
+* 2.1
+<img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-1.jpg" width=50% height=50%>
+
+* 2.4
+<img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-4.jpg" width=50% height=50%>
+
+* 2.7
+<img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-7.jpg" width=50% height=50%>
+
+* 2.11
+<img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-11.jpg" width=50% height=50%>
+
+* 2.15
+<img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-15.jpg" width=50% height=50%>
+</details>
+<details  open>
+  <summary>Currently Unsupported Boards</summary>
+</details>
 </details>
 
