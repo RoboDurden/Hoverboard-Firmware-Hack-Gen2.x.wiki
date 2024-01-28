@@ -80,7 +80,7 @@
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-18.jpg" width=50% height=50%>
 
 * 2.19 (GD32F130C6T6)
-<img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-19.jpg" width=50% height=50%>
+<img src="https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/005b84c3-dc7b-4274-9357-4ee6c4e49b4b" width=50% height=50%>
 
 </details>
 </details>
