@@ -1,5 +1,5 @@
 > [!WARNING]
-> Warning! This is a work in progress!
+> Warning! This is a work in progress! [Contribute to the Wiki!](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/56)
 
 # Welcome to the Hoverboard-Firmware-Hack-Gen2.x wiki!
 
