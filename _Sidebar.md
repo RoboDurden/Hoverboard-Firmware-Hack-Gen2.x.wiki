@@ -12,8 +12,7 @@
 * Flash via Keil
 * Flash via PYocd
 * Flash via StLink Utilities
-* Flash via Stm32 Cube Programmer
-
+* [Flash via Stm32 Cube Programmer](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-Stm32-Cube-Programmer)
 **[Serial Flashing](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Serial-flashing-method)**
 
 [**Auto Detect Pins**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/AutoDetect-Pins)
