@@ -42,9 +42,7 @@ it is sugested to just use your esp32 for autodetect perpouse, although not nece
 
 the autodetect packet is sent in plain acsii so if you wanted you can use a USB to serial adapter with baud 19200
 
-the wiring diagram is like this below
-
-idk where i saved the image
+the wiring diagram is like one in [remote uartbus](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-Methods#Remote-UART-Bus) but with only one board and no diodes is needed
 
 ## flash repeater software on esp
 
