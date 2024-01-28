@@ -6,25 +6,25 @@
 <details open>
   <summary>Supported Boards</summary>
 
-* 2.0
+* 2.0 (GD32F130C8)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-0.jpg" width=50% height=50%>
 
-* 2.2
+* 2.2 (GD32F130K8)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-2.jpg" width=50% height=50%>
 
-* 2.3
+* 2.3 (GD32F130C8)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-3.jpg" width=50% height=50%>
 
-* 2.6.1
+* 2.6.1 (GD32F130C6T6)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-6.jpg" width=50% height=50%>
 
-* 2.10
+* 2.10 (GD32F130C8)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-10.jpg" width=50% height=50%>
 
-* 2.13
+* 2.13 (GD32F130C8T6)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-13.jpg" width=50% height=50%>
 
-* 2.18
+* 2.18 (GD32F130C8)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-18.jpg" width=50% height=50%>
 
 </details>
@@ -37,49 +37,49 @@
 * 2.1
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-1.jpg" width=50% height=50%>
 
-* 2.4
+* 2.4 (GD32F130C8)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-4.jpg" width=50% height=50%>
 
-* 2.7
+* 2.7 (GD32E230C8T6)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-7.jpg" width=50% height=50%>
 
-* 2.11
+* 2.11 (GD32F130C8T6)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-11.jpg" width=50% height=50%>
 
-* 2.15
+* 2.15 (GD32F130C8T6)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-15.jpg" width=50% height=50%>
 </details>
 <details  open>
   <summary>Currently Unsupported Boards</summary>
 
-* 2.5 
+* 2.5 (GD32F130C6T6)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-5.jpg" width=50% height=50%>
 
 * 2.6 
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-6.jpg" width=50% height=50%>
 
-* 2.8 
+* 2.8 (MM32SPIN05PF)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-8.jpg" width=50% height=50%>
 
-* 2.9 
+* 2.9 (GD32F103C6T6)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-9.jpg" width=50% height=50%>
 
-* 2.12 
+* 2.12 (GD32F130C8)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-12.jpg" width=50% height=50%>
 
-* 2.14 
+* 2.14 (GD32F130C6T6)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-14.jpg" width=50% height=50%>
 
-* 2.16 
+* 2.16 (GD32F130C8T6)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-16.jpg" width=50% height=50%>
 
-* 2.17 
+* 2.17 (GD32F130C6T6)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-17.jpg" width=50% height=50%>
 
-* 2.18
+* 2.18 (GD32F130C8)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-18.jpg" width=50% height=50%>
 
-* 2.19
+* 2.19 (GD32F130C6T6)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-19.jpg" width=50% height=50%>
 
 </details>
