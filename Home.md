@@ -7,7 +7,7 @@
   <summary>Supported Boards</summary>
 
 * 2.0 (GD32F130C8)
-<img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-0.jpg" width=50% height=50%>
+<img src="https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/a838d4ee-f767-4042-8815-c0332c3e812f" width=50% height=50%>
 
 * 2.2 (GD32F130K8)
 <img src="https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-2.jpg" width=50% height=50%>
