@@ -27,7 +27,7 @@
   <summary><b>MM32SPIN06PF</b></summary>
 </details>
 <details>
-  <summary><b>M32SPIN05PF</b></summary>
+  <summary><b>MM32SPIN05PF</b></summary>
   <li><a href="https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/MM32SPIN05PF%E2%80%90Layout-2.8">Layout 2.8</a></li>
 </details>
 <details>
