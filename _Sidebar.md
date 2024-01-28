@@ -18,6 +18,12 @@
 
 [**Auto Detect Pins**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/AutoDetect-Pins)
 
+**Control Methods**
+* Remote Dummy
+* Remote UART
+* Remote UART BUS
+* Remote REMOTE CRSF
+
 **MCUs**
 * [example page](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Example-page-for-creating-new-board-layout)
 <details>
