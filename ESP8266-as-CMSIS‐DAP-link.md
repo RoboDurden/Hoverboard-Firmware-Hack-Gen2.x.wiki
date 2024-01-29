@@ -1,8 +1,10 @@
 *If you do not have a STlink-v2 clone and are not willing to spend $1 and 1 month for buying one from China then this is the correct place to look for!*
 
+### Intro
+
 @windowsair have made a awesome project that turns your esp32/esp8266 which you will need anyways to control the hoverboard into a CMSIS-DAP to flash firmware on hoverboard for the first time, after the firmware is installed you can use your esp32 to control it.
 
-### How to:
+### How to
 
 1. **Download esphome flasher to upload the firmware to esp.**
     > If you have experience of installing bin file on esp then you can skip this step.
