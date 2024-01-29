@@ -26,7 +26,7 @@
 * [Remote CRSF](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-Methods#Remote-CRSF)
 
 **MCUs**
-* [example page](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Example-page-for-creating-new-board-layout)
+
 <details>
   <summary><b>LKS32MC088</b></summary>
 </details>
@@ -34,7 +34,9 @@
   <summary><b>MM32SPIN06PF</b></summary>
 </details>
 <details>
-  <summary><b>MM32SPIN05PF</b></summary>
+  <summary><b>
+<a href="https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Example-page-for-creating-new-board-layout">MM32SPIN05PF</a>
+</b></summary>
   <li><a href="https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/MM32SPIN05PF%E2%80%90Layout-2.8">Layout 2.8</a></li>
 </details>
 <details>
@@ -70,6 +72,8 @@
   <summary><b>GD32F103C6T6</b></summary>
   <li>Layout 2.9</li>
 </details>
+
+* [example page](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Example-page-for-creating-new-board-layout)
 
 
 
