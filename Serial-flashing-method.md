@@ -54,11 +54,12 @@ the example soldering job is definitely not the best but it did work
 ![image](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/4e65cc97-4b04-4778-8b96-3734bf5152a1)
 
 5. click connect 
-6.the flash should be read and if lock it will be unlocked automaticly
+6. the flash should be read and if lock it will be unlocked automaticly
 
 ![image](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/84297875-a607-44d8-9994-5ce7d87a2fe0)
 
-7.click open file and choose the hex file, then press download
+7. click open file and choose the hex file, then press download
+
 8. after a while it should say download complete
 
 ![image](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/4ecf8265-5cfc-4816-8593-a371a9e2a0eb)
