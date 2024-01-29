@@ -39,7 +39,7 @@ the example soldering job is definitely not the best but it did work
 
 ![IMG_20240129_2220292](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/ff94b6a4-3366-42c4-8c79-3f2ffad2d3da)
 
-![IMG_20240129_2247172](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/b7517e98-6057-4b0e-bf48-1d3148da0acb)
+![IMG_20240130_011527](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/76b71916-2d64-43d1-8bb4-fcf958960009)
 
 ## flashing
 
