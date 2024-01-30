@@ -1,5 +1,5 @@
 > [!CAUTION]
-> Warning! Using serial flashing require doing micro soldering to the pin(s) of gd32, please use the SWD flashing method if you are not comfortable doing it!)
+> Warning! Using serial flashing requires doing micro soldering to the pin(s) of gd32, please use the SWD flashing method if you are not comfortable doing it!)
 
 ## Usage
 
