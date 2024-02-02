@@ -31,14 +31,14 @@
   <summary><b>LKS32MC088</b></summary>
 </details>
 <details>
-  <summary><b>MM32SPIN06PF</b></summary>
+  <summary><b>MM32SPIN06PF </b></summary>
 </details>
 <details>
   <summary><b>
-<a href="https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Example-page-for-creating-new-board-layout">MM32SPIN05PF</a>
+MM32SPIN05PF 2.8
 </b></summary>
-  <li><a href="https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/MM32SPIN05PF%E2%80%90Layout-2.8">Layout 2.8</a></li>
-</details>
+  <li><a href="https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/MM32SPIN05PF%E2%80%90Layout-2.8">Layout 2.8.0</a></li>
+  <li><a href="https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/59">Layout 2.8.1</a></li></details>
 <details>
   <summary> <b>GD32F130C8</b> </summary>
     <li>Layout 2.0</li>
