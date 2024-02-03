@@ -46,7 +46,7 @@ the wiring diagram is like one in [remote uartbus](https://github.com/RoboDurden
 
 ## flash repeater software on esp
 
-flash this [firmware](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x-MM32/blob/main/Arduino%20Examples/Autodetect/Autodetect.ino)on esp, you need to build it your self with arduino ide unfortunately
+flash this [firmware](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x-MM32/blob/main/Arduino%20Examples/Autodetect/Autodetect.ino) on esp, you need to build it your self with arduino ide unfortunately
 
 ## start autodetect
 
