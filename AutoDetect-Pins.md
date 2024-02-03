@@ -38,11 +38,12 @@ installation method please see [SWD flashing](example.com)
 
 ## connecting serial lines
 
-it is sugested to just use your esp32 for autodetect perpouse, although not necessary, it convert the serial voltage to 3.3v for you
+It is suggested to just use your esp32 for autodetect purpose, although not necessary, it convert the serial voltage to 3.3v for you
 
 the autodetect packet is sent in plain acsii so if you wanted you can use a USB to serial adapter with baud 19200
 
 the wiring diagram is like one in [remote uartbus](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-Methods#Remote-UART-Bus) but with only one board and no diodes is needed
+![](https://private-user-images.githubusercontent.com/142502122/300270060-a0c75fc2-c356-406b-b9a0-546e640213a4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDY5OTUxMzgsIm5iZiI6MTcwNjk5NDgzOCwicGF0aCI6Ii8xNDI1MDIxMjIvMzAwMjcwMDYwLWEwYzc1ZmMyLWMzNTYtNDA2Yi1iOWEwLTU0NmU2NDAyMTNhNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMjAzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDIwM1QyMTEzNThaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hZmRjMmZiNWIyODlmN2ZiY2FhOWU5MGQwMDczZTZjNWI3YjI3NGU1ZDIwNzA2OWM4NjEzMGY1YTU5NmVhOWJjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.Hz7hdEXaZcEza7qsWfmwgbnPz9EtCFUpEw3GOZvXvNA)
 
 ## flash repeater software on esp
 
