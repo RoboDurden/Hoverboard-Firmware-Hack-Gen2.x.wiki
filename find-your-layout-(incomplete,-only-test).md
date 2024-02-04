@@ -46,14 +46,20 @@
 <details>
   <summary>select</summary>
 
+![GD32F130C8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/97e32b47-8592-4fee-a6cf-163bebd99431)
 <details>
-  <summary>GD32F130</summary>
+  <summary>GD32F130C8 (64kB)</summary>
 
 ## 2.2 (GD32F130K8)
 ![layout 2.2](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-2.jpg)
 - [details](Schematics_2.2/)
 - [how to unlock..](https://github.com/JRomainG/GD32F130K6-hoverboard-hack)
 
+</details>
+
+![GD32F130C6](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/86aa7962-e1db-4910-b2c2-9512ddfbe28e)
+<details>
+  <summary>GD32F130C6 (32kB)</summary>
 
 ## 2.6 + 2.6.1 (GD32F130C6T6)
 ![layout 2.4](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-6.jpg)
@@ -63,6 +69,7 @@
 
 </details>
 
+![MM32SPIN06](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/9c5263ba-f7d6-46e8-9c4c-65e1f1cd3eba)
 <details>
   <summary>MM32SPIN05</summary>
 
