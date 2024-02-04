@@ -107,11 +107,6 @@
 - [details](Schematics_2.4/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/3)
 
-#### 2.7 (todo)
-![layout 2.4](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-7.jpg)
-- [details](Schematics_2.7/)
-- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/16)
-
 ## 2.11 (todo)
 ![layout 2.11](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-11.jpg)
 - [details](Schematics_2.11/)
@@ -132,6 +127,21 @@
 
 ***
 </details>
+
+![GD32E230](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/c12d3afb-0fc7-41ac-9d49-21ccb9b3a616)
+<details>
+  <summary>GD32E230</summary>
+
+
+#### 2.7 (todo)
+![layout 2.7](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-7.jpg)
+- [details](Schematics_2.7/)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/16)
+
+***
+</details>
+
+
 
 ![MM32SPIN06](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/9c5263ba-f7d6-46e8-9c4c-65e1f1cd3eba)
 <details>
