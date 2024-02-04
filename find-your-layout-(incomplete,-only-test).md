@@ -59,11 +59,6 @@
 ![layout 2.4](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-5.jpg)
 - [details](Schematics_2.5/)
 
-## 2.9 (todo)
-![layout 2.9](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-9.jpg)
-- [details](Schematics_2.9/)
-- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/23)
-
 # 2.14
 ![layout 2.14](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-14.jpg)
 - [details](Schematics_2.14/)
@@ -76,7 +71,12 @@
 <details>
   <summary>GD32F103 or STM32F103 (32kB)</summary>
 
-# 2.12 (todo)
+## 2.9 (todo)
+![layout 2.9](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-9.jpg)
+- [details](Schematics_2.9/)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/23)
+
+## 2.12 (todo)
 ![layout 2.12](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-12.jpg)
 - [details](Schematics_2.12/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/28)
