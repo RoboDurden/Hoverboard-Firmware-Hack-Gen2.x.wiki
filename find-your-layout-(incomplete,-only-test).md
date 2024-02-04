@@ -48,6 +48,7 @@
 - [details](Schematics_2.18/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/40)
 
+***
 </details>
 
 ![GD32F130C6](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/86aa7962-e1db-4910-b2c2-9512ddfbe28e)
@@ -68,6 +69,7 @@
 - [details](Schematics_2.14/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/36)
 
+***
 </details>
 
 ![STM32F103](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/ec0fa608-00c8-49a1-a30f-429be0b7a8ce)
@@ -79,6 +81,7 @@
 - [details](Schematics_2.12/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/28)
 
+***
 </details>
 
 </details>
@@ -114,6 +117,7 @@
 - [details](Schematics_2.11/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/27)
 
+***
 </details>
 
 ![GD32F130C6](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/86aa7962-e1db-4910-b2c2-9512ddfbe28e)
@@ -126,6 +130,7 @@
 - [issue 2.6](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/12)
 - [issue 2.6.1](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/49)
 
+***
 </details>
 
 ![MM32SPIN06](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/9c5263ba-f7d6-46e8-9c4c-65e1f1cd3eba)
@@ -137,6 +142,7 @@
 - [details](Schematics_2.8/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/22)
 
+***
 </details>
 
 </details>
@@ -163,7 +169,7 @@
 - [details](Schematics_2.20/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/58)
 
-
+***
 </details>
 
 ![GD32F130C6](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/86aa7962-e1db-4910-b2c2-9512ddfbe28e)
@@ -180,7 +186,7 @@
 - [details](Schematics_2.19/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/52)
 
-
+***
 </details>
 
 
