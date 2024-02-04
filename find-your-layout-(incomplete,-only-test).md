@@ -21,17 +21,17 @@
 ## 2.1
 ![layout 2.1](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-1.jpg)
 
-## 2.10 (GD32F130C8)
+## 2.10
 ![layout 2.10](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-10.jpg)
 - [details](Schematics_2.10/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/25)
 
-## 2.13 (GD32F130C8T6)
+## 2.13
 ![layout 2.13](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-13.jpg)
 - [details](Schematics_2.13/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/33)
 
-## 2.18 (GD32F130C8) - only change to 2.0 is Hall_A <-> Hall_C
+## 2.18 (only change to 2.0 is Hall_A <-> Hall_C)
 ![layout 2.18](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-18.jpg)
 - [details](Schematics_2.18/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/40)
@@ -45,6 +45,23 @@
 ## 2.5 (todo)
 ![layout 2.4](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-5.jpg)
 - [details](Schematics_2.5/)
+
+## 2.9 (todo)
+![layout 2.9](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-9.jpg)
+- [details](Schematics_2.9/)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/23)
+
+
+</details>
+
+![STM32F103](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/ec0fa608-00c8-49a1-a30f-429be0b7a8ce)
+<details>
+  <summary>GD32F103 or STM32F103 (32kB)</summary>
+
+# 2.12 (todo)
+![layout 2.12](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-12.jpg)
+- [details](Schematics_2.12/)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/28)
 
 </details>
 
@@ -61,7 +78,7 @@
 <details>
   <summary>GD32F130C8 (64kB)</summary>
 
-## 2.2 (GD32F130K8)
+## 2.2 (K8 = 32 pin MCU package)
 ![layout 2.2](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-2.jpg)
 - [details](Schematics_2.2/)
 - [how to unlock..](https://github.com/JRomainG/GD32F130K6-hoverboard-hack)
@@ -71,6 +88,15 @@
 - [details](Schematics_2.4/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/3)
 
+#### 2.7 (todo)
+![layout 2.4](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-7.jpg)
+- [details](Schematics_2.7/)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/16)
+
+## 2.11 (todo)
+![layout 2.11](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-11.jpg)
+- [details](Schematics_2.11/)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/27)
 
 </details>
 
@@ -78,7 +104,7 @@
 <details>
   <summary>GD32F130C6 (32kB)</summary>
 
-## 2.6 + 2.6.1 (GD32F130C6T6)
+## 2.6 + 2.6.1
 ![layout 2.6](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-6.jpg)
 - [details](Schematics_2.6/)
 - [issue 2.6](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/12)
