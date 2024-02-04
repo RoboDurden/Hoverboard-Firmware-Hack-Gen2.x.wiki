@@ -46,7 +46,7 @@
 <details>
   <summary>select</summary>
 
-<details open>
+<details>
   <summary>GD32F130</summary>
 
 ## 2.2 (GD32F130K8)
@@ -62,6 +62,17 @@
 - [issue 2.6.1](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/49)
 
 </details>
+
+<details>
+  <summary>MM32SPIN05</summary>
+
+## 2.8 (MM32SPIN05PFOP)
+![layout 2.8](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-8.jpg)
+- [details](Schematics_2.8/)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/22)
+
+</details>
+
 </details>
 
 ***
