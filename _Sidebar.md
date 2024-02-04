@@ -73,6 +73,8 @@ MM32SPIN05PF 2.8
   <li>Layout 2.9</li>
 </details>
 
+**Submit New Layout**
+
 * [example page](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Example-page-for-creating-new-board-layout)
 
 
