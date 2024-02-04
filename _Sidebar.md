@@ -25,7 +25,7 @@
 * [Remote UART BUS](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-Methods#Remote-UART-Bus)
 * [Remote CRSF](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-Methods#Remote-CRSF)
 
-**MCUs**
+**Layout MCUs**
 
 <details>
   <summary><b>LKS32MC088</b></summary>
