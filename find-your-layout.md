@@ -7,11 +7,11 @@
 
 
 <details>
-  <summary>select</summary>
+  <summary>select = 9 boards</summary>
 
 ![GD32F130C8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/97e32b47-8592-4fee-a6cf-163bebd99431)
 <details >
-  <summary>GD32F130C8 (64 kB)</summary>
+  <summary>GD32F130C8 (64 kB) = 7 boards</summary>
 
 ## 2.0
 ![layout 2.0](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-0.jpg)
@@ -41,8 +41,6 @@
 - [details](Schematics_2.16/)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/42)
 
-
-
 ## 2.18 (only change to 2.0 is Hall_A <-> Hall_C)
 ![layout 2.18](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-18.jpg)
 - [details](Schematics_2.18/)
@@ -53,7 +51,7 @@
 
 ![GD32F130C6](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/86aa7962-e1db-4910-b2c2-9512ddfbe28e)
 <details>
-  <summary>GD32F130C6 (32kB)</summary>
+  <summary>GD32F130C6 (32kB) = 2 boards</summary>
 
 ## 2.5 (todo)
 ![layout 2.4](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-5.jpg)
@@ -69,7 +67,7 @@
 
 ![STM32F103](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/ec0fa608-00c8-49a1-a30f-429be0b7a8ce)
 <details>
-  <summary>GD32F103 or STM32F103 (32kB)</summary>
+  <summary>GD32F103 or STM32F103 = 2 boards</summary>
 
 ## 2.9 (todo)
 ![layout 2.9](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-9.jpg)
@@ -91,11 +89,11 @@
 # three gate driver chips:
 ![three gate driver chips](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/a8ac42d6-7de3-407f-a271-d56bc8b8529a)
 <details>
-  <summary>select</summary>
+  <summary>select = 5 boards</summary>
 
 ![GD32F130C8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/97e32b47-8592-4fee-a6cf-163bebd99431)
 <details>
-  <summary>GD32F130C8 (64kB)</summary>
+  <summary>GD32F130C8 (64kB) = 3 boards</summary>
 
 ## 2.2 (K8 = 32 pin MCU package)
 ![layout 2.2](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-2.jpg)
@@ -117,7 +115,7 @@
 
 ![GD32F130C6](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/86aa7962-e1db-4910-b2c2-9512ddfbe28e)
 <details>
-  <summary>GD32F130C6 (32kB)</summary>
+  <summary>GD32F130C6 (32kB) = 1 board</summary>
 
 ## 2.6 + 2.6.1
 ![layout 2.6](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-6.jpg)
@@ -130,7 +128,7 @@
 
 ![GD32E230](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/c12d3afb-0fc7-41ac-9d49-21ccb9b3a616)
 <details>
-  <summary>GD32E230</summary>
+  <summary>GD32E230 = 1 board</summary>
 
 
 #### 2.7 (todo)
@@ -145,7 +143,7 @@
 
 ![MM32SPIN06](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/9c5263ba-f7d6-46e8-9c4c-65e1f1cd3eba)
 <details>
-  <summary>MM32SPIN05</summary>
+  <summary>MM32SPIN05 = 1 board</summary>
 
 ## 2.8 (MM32SPIN05PFOP)
 ![layout 2.8](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-8.jpg)
@@ -163,11 +161,11 @@
 ![one gate driver chip](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/09600ca7-071a-4558-970a-29b61e571533)
 
 <details>
-  <summary>select</summary>
+  <summary>select = 4 boards</summary>
 
 ![GD32F130C8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/97e32b47-8592-4fee-a6cf-163bebd99431)
 <details>
-  <summary>GD32F130C8 (64 kB)</summary>
+  <summary>GD32F130C8 (64 kB) = 2 boards</summary>
 
 ## 2.3
 ![layout 2.3](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-3.jpg)
@@ -184,7 +182,7 @@
 
 ![GD32F130C6](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/86aa7962-e1db-4910-b2c2-9512ddfbe28e)
 <details>
-  <summary>GD32F130C6 (32kB)</summary>
+  <summary>GD32F130C6 (32kB) = 2 boards</summary>
 
 ## 2.17
 ![layout 2.16](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-17.jpg)
