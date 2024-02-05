@@ -9,9 +9,10 @@
 <details>
   <summary>select = 9 boards</summary>
 
+***
 ![GD32F130C8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/97e32b47-8592-4fee-a6cf-163bebd99431)
 <details >
-  <summary>GD32F130C8 (64 kB) = 7 boards</summary>
+  <summary>GD32F130C8 (64 kB) = 7 boards </summary>
 
 ## 2.0
 ![layout 2.0](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Overview_2-0.jpg)
@@ -91,6 +92,8 @@
 <details>
   <summary>select = 5 boards</summary>
 
+***
+
 ![GD32F130C8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/97e32b47-8592-4fee-a6cf-163bebd99431)
 <details>
   <summary>GD32F130C8 (64kB) = 3 boards</summary>
@@ -162,6 +165,7 @@
 
 <details>
   <summary>select = 4 boards</summary>
+***
 
 ![GD32F130C8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/97e32b47-8592-4fee-a6cf-163bebd99431)
 <details>
