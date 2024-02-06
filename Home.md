@@ -7,7 +7,7 @@
 You will first need to identify your board/layout. If you don't find your board please submit a new board request, so it can be added.
 
 # Try the interactive board identifier
-# Analog gate drivers:
+## Analog gate drivers:
 ![analog gate drivers](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/a9e9812b-e77a-496e-adbc-504ca3d0f41e)
 
 
@@ -92,7 +92,7 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ***
 
-# three gate driver chips:
+## Three Gate Driver Chips:
 ![three gate driver chips](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/a8ac42d6-7de3-407f-a271-d56bc8b8529a)
 <details>
   <summary>select = 5 boards</summary>
@@ -165,7 +165,7 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ***
 
-# one gate driver chip:
+## One Gate Driver Chip:
 ![one gate driver chip](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/09600ca7-071a-4558-970a-29b61e571533)
 
 <details>
