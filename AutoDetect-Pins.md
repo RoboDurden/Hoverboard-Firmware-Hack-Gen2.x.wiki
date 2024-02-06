@@ -32,7 +32,10 @@ To use the autodetect, you need to establish connection to the motherboard contr
 
 ## Flashing Firmware
 
-Download the prebuilt binary for [serial0 (tx=pa2 rx=pa3)](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/blob/main/BinariesToTest/hoverboard%20autodetect%20GD32F130%20tx%3DPA2%2C%20rx%3DPA3.bin) or [serial1(tx=pb6 rx=pb7)](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/blob/main/BinariesToTest/hoverboard%20autodetect%20GD32F130%20tx%3DPB6%2C%20rx%3DPB7.bin)
+Download the prebuilt binary 
+* [hoverboard autodetect GD32F130 tx=PA2, rx=PA3](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/blob/main/BinariesToTest/hoverboard%20autodetect%20GD32F130%20tx%3DPA2%2C%20rx%3DPA3.bin)
+* [hoverboard autodetect GD32F130 tx=PB6, rx=PB7](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/blob/main/BinariesToTest/hoverboard%20autodetect%20GD32F130%20tx%3DPB6%2C%20rx%3DPB7.bin)
+* [hoverboard autodetect STM32F103/GD32F103 tx=PB6, rx=PB7](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/blob/main/BinariesToTest/hoverboard%20autodetect%20STM32F103%20tx%3DPB6%2C%20rx%3DPB7.bin)
 
 Installation method please see [SWD flashing](example.com)
 
