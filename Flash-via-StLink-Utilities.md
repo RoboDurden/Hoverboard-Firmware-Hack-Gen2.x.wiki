@@ -12,7 +12,7 @@ If this is your first time flashing the board, it is probably locked, when you p
 
 ![abdosalm_1-1691592707345](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/bddf57de-b609-473b-b5da-749237c66786)
 
-Now go to target/option bytes and select disable readout protection
+Now on the menu go to Target->Option Bytes and change Readout Protection from Enabled to Disabled.
 
 ![image](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/da40b007-56bf-4ed1-a5c8-8d9dd9016a4a)
 ![image](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/b66c0263-78af-4bbd-8755-8c840103271d)
@@ -22,7 +22,7 @@ After you press apply it will error says option byte write failed please reset t
 ![image](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/fc810616-9eec-4936-97ec-ddbf9ec8ad04)
 
 
-But it actually is succeeded so do not reset just press connect again and now it will read the flash which is all `ffff` because it is erased after unlock
+But it was actually successful, so do not reset just press connect again and now it will read the flash which is all `ffff` because it is erased after unlock
 
 ## Flashing
 
