@@ -169,12 +169,5 @@ Save the files
 Build the target Menu Project Build or F7
 Check for errors
 Flash/Download the hex to your mcu Menu Flash Download or F8
-Click on the debug menu
-I get issues on startup_mm32spin06xx_s_keil.s on line 101 "LDR     R0, =__initial_sp"
-![image](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/60077676/ff3c9512-b78d-4171-bdde-90add6d877bf)
-
-If you don't run in debugging issue you should be able to disconnect the usb connect your baord to power press the power button, and hopefully you LED daughter board lights up.
-
-If you know why I am getting errors on line 101 and beyond please let me know.
 
 
