@@ -80,94 +80,21 @@ By default the MM32SPIN05PF mcu is not included as a built in packs with KEIL. D
 ![Keil Pack Installer 2](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/60077676/b1d15aef-0880-47c8-99c9-6213e525b6b1)
 
 ### Downloading MM32spin05pf Blink example project
-1. Open the Keil Pack Installer
-2. Search for MM32SPIN05PF
-3. Select the board
-4. ON the left screen click the Examples tab
-5. Click Copy on the "MM32_MBSPIN0xx_Board GPIO LED blinky" option
-6. Choose a location to save the files
+1. Download the Blink test project/script
+1.1 Choose a location to save the files
    *no spaces in the folder path, this will help if you use PYOCD later
-7. Check the box "Launch uVision"
-![Screenshot 2024-01-25 6 34 32 PM](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/60077676/71aa5226-63a2-4bfc-82a9-5659add51195)
-
-8. Once open press Alt+F7 to open the "options for Target" menu
-9. On the Target tab update the Arm Compiler to "Use default compiler version 6"
+2. Open the project in Keil
+3. Once open press Alt+F7 to open the "options for Target" menu
+4. On the Target tab update the Arm Compiler to "Use default compiler version 6"
 ![Screenshot 2024-01-25 6 50 33 PM](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/60077676/b22a18e8-a915-475a-a94d-19d42d4d4a8f)
-10. On the output tab make sure "Create HEX file", click "Select Folder for Objects.." if you want to change the folder where the HEX file will be saved, and change the name of the file from "MBOUT" in the Name of Executable field if you want
+5. On the output tab make sure "Create HEX file", click "Select Folder for Objects.." if you want to change the folder where the HEX file will be saved, and change the name of the file from "MBOUT" in the Name of Executable field if you want
     * You will need the HEX file if you choose to flash with PYocd
-11. On the Debug tab you will select you SWD programmer
-12. Click Settings and make sure you have a device in the SW Device section
+6. On the Debug tab you will select you SWD programmer
+7. Click Settings and make sure you have a device in the SW Device section
 ![Screenshot 2024-01-25 6 51 13 PM](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/60077676/84860d83-5004-4c45-9ec7-b2f72eb8bfa1)
-13. We need update the pins in led.c led.h & main.c
-
-#### HARDWARE/led.c
-* Replace lines 41-62
-```
-void LED_Init(void)
-{
-    RCC->AHBENR |= RCC_AHBENR_GPIOA | RCC_AHBENR_GPIOD;                
-
-    GPIOA->CRH &= ~(GPIO_CNF_MODE_MASK << GPIO_CRH_CNF_MODE_11_Pos);
-    GPIOA->CRH |= GPIO_CNF_MODE_OUT_PP << GPIO_CRH_CNF_MODE_11_Pos;
-
-    GPIOA->ODR |= GPIO_ODR_ODR11;                                              
-
-
-    GPIOD->CRL &= ~((GPIO_CNF_MODE_MASK << GPIO_CRL_CNF_MODE_2_Pos) | \
-                    (GPIO_CNF_MODE_MASK << GPIO_CRL_CNF_MODE_3_Pos)  );
-    GPIOD->CRL |=  ((GPIO_CNF_MODE_OUT_PP << GPIO_CRL_CNF_MODE_2_Pos) | \
-                    (GPIO_CNF_MODE_OUT_PP << GPIO_CRL_CNF_MODE_3_Pos) );
-
-    GPIOD->ODR |= GPIO_ODR_ODR2 | GPIO_ODR_ODR3;               
-
-    LED1_OFF();
-    LED2_OFF();
-    LED3_OFF();
-
-}
-```
-
-#### USER/main.c
-* Replace lines 40-52
-```
-s32 main(void)
-{
-    u32 i;
-    LED_Init();
-    while(1) {
-        LED1_TOGGLE();
-        LED2_TOGGLE();
-        LED3_TOGGLE();
-
-        i = 1000000;
-        while(i--);
-    }
-}
-```
-
-#### led.h
-1. Double click on the HARDWARE folder from the file prompt select file type "*.h"
-2. Add the file led.h
-* Replace lines 41-56
-```
-#define LED1_ON()     GPIOA->BRR=GPIO_BRR_BR11
-#define LED1_OFF()    GPIOA->BSRR = GPIO_BSRR_BS11
-#define LED1_TOGGLE()  (GPIOA->ODR&GPIO_ODR_ODR11)?(GPIOA->BRR=GPIO_BRR_BR11):(GPIOA->BSRR = GPIO_BSRR_BS11)
-
-
-#define LED2_ON()   GPIOD->BRR=GPIO_BRR_BR2
-#define LED2_OFF()  GPIOD->BSRR = GPIO_BSRR_BS2
-#define LED2_TOGGLE()  (GPIOD->ODR&GPIO_ODR_ODR2)?(GPIOD->BRR=GPIO_BRR_BR2):(GPIOD->BSRR = GPIO_BSRR_BS2)
-
-#define LED3_ON()   GPIOD->BRR=GPIO_BRR_BR3
-#define LED3_OFF()  GPIOD->BSRR = GPIO_BSRR_BS3
-#define LED3_TOGGLE()  (GPIOD->ODR&GPIO_ODR_ODR3)?(GPIOD->BRR=GPIO_BRR_BR3):(GPIOD->BSRR = GPIO_BSRR_BS3)
-
-```
-
-Save the files
-Build the target Menu Project Build or F7
-Check for errors
-Flash/Download the hex to your mcu Menu Flash Download or F8
+8. Save the files
+9. Build the target Menu Project Build or F7
+10. Check for errors
+11. Flash/Download the hex to your mcu Menu Flash Download or F8
 
 
