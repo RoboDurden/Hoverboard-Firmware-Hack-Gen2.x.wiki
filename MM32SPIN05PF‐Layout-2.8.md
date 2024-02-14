@@ -65,10 +65,10 @@ By default the MM32SPIN05PF mcu is not included as a built in target with PYOCD.
       * A .bin file is also acceptable
 3. Once you see "I  Erasing chip... [eraser]" disconnect NREST from ground
       * C Memory transfer fault (Unspecified error.) [__main__]
-      ** You did not successfully bring NREST to ground
+        * You did not successfully bring NREST to ground
       * W Timed out waiting for core to halt after reset (state is RESET) [cortex_m]
         C cannot write registers pc, r0, r1, r2, r9, sp, lr because core #0 is not halted [__main__]
-      ** You did not disconnect NREST from ground in time
+        * You did not disconnect NREST from ground in time
 
 ```
 C:\Users\X>pyocd erase -t mm32spin05pf --chip
