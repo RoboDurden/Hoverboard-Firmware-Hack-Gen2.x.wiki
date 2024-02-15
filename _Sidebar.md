@@ -10,7 +10,7 @@
 * [CH552](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/CH552-as-CMSIS%E2%80%90DAP-link)
 
 **SWD Flashing**
-* Flash via Keil
+* [Flash via Keil](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-Keil)
 * Flash via PYocd
 * [Flash via StLink Utilities](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-StLink-Utilities)
 * [Flash via Stm32 Cube Programmer](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-Stm32-Cube-Programmer)
