@@ -19,16 +19,16 @@ To be able to use the autodetect feature you will need the below parts
 
 Only GD32f series is supported by autodetect, if you have new mcu please start a new issue with name of the MCU and pictures
 
-SWD connector is typically located near the mcu with 4 pins which is 3V3 GND SWDIO SWCLK, some contain a 5th pin NSRST.
+SWD connector is typically located near the mcu with 4 pins which is 3V3 GND SWDIO SWCLK (order will vary), some contain a 5th pin NSRST.
 
 ![image](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/719c9176-37b8-4d69-9dcf-7430c05ea2c8)
 
 
 ## Serial Port
 
-To use the autodetect, you need to establish connection to the motherboard controller, so you will need to find at least one serial port, all known gen2.x boards use serial0(tx=pa2 rx=pa3) for comms masterslave, as it is very easily acessable we will use it for connecting our esp to.
+To use the autodetect, you need to establish connection to the motherboard controller, so you will need to find at least one serial port, all known gen2.x boards use serial0(tx=pa2 rx=pa3) for comms masterslave (this is usually the 4 pin cable between the master and slave boards), as it is very easily accessible we will use it for connecting our ESP to.
 
-**The VCC on comms masterslave connector is 15v, do not connect it to the ESP**
+**The VCC on comms masterslave connector is 12/15v, do not connect it to the ESP! You will fry your ESP.**
 
 ## Flashing Firmware
 
