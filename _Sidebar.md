@@ -11,7 +11,7 @@
 
 **SWD Flashing**
 * [Flash via Keil](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-Keil)
-* Flash via PYocd
+* [Flash via PYocd](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-PYocd)
 * [Flash via StLink Utilities](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-StLink-Utilities)
 * [Flash via Stm32 Cube Programmer](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-Stm32-Cube-Programmer)
 
