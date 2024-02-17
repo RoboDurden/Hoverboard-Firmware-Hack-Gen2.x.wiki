@@ -5,7 +5,7 @@ Converting a generic St Link V2 to Jlink
 
 In some instances your generic St Link V2 will not be recognized by Keil or pyocd. In this situation we can use a utility by J-Link, and convert the St Link V2 to J-Link. In my case my generic St Link V2 came with a Geehy APM332FEPSCBT6, which wasn't recognized by pyocd or keil.
 
-1. Download STLinkReflash (Version 190812 tested)
+1. Download [STLinkReflash](https://www.segger.com/downloads/jlink#STLink_Reflash) (Version 190812 tested)
 2. In order to convert the generic st link v2, we must modify the following offsets in STLinkReflash.exe 
    *I used a piece of software called [HxD](https://mh-nexus.de/en/downloads.php?product=HxD20) to modify the offsets on my exe file.
 
