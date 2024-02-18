@@ -34,22 +34,22 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ## 2.1.11
 ![ex 2.13](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.11.jpg)
-- [details](Schematics_2.13/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v11%3D2.13)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/33)
 
 ## 2.1.13
 ![ex 2.15](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.13.jpg)
-- [details](Schematics_2.15/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v13%3D2.15)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/38)
 
 ## 2.1.14
 ![ex 2.16](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.14.jpg)
-- [details](Schematics_2.16/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v14%3D2.16)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/42)
 
 ## 2.1.16 (only change to 2.0 is Hall_A <-> Hall_C)
 ![ex 2.18](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.16.jpg)
-- [details](Schematics_2.18/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v16%3D2.18)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/40)
 
 ***
@@ -61,11 +61,11 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ## 2.1.6 (todo)
 ![ex 2.4](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.6.jpg)
-- [details](Schematics_2.5/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v6%3D2.4)
 
 # 2.1.12
 ![ex 2.14](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.12.jpg)
-- [details](Schematics_2.14/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v12%3D2.14)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/36)
 
 ***
@@ -77,12 +77,12 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ## 2.2.1 (todo)
 ![ex 2.9](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.2.1.jpg)
-- [details](Schematics_2.9/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_2%3DGD32F103/v1%3D2.9)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/23)
 
 ## 2.2.2 (todo)
 ![ex 2.12](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.2.2.jpg)
-- [details](Schematics_2.12/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_2%3DGD32F103/v2%3D2.12)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/28)
 
 ***
@@ -105,17 +105,17 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ## 2.1.3 (K8 = 32 pin MCU package)
 ![ex 2.2](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.3.jpg)
-- [details](Schematics_2.2/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v3%3D2.2)
 - [how to unlock..](https://github.com/JRomainG/GD32F130K6-hoverboard-hack)
 
 ## 2.1.5 (todo)
 ![ex 2.4](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.5.jpg)
-- [details](Schematics_2.4/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v5%3D2.4)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/3)
 
 ## 2.1.9 (todo)
 ![ex 2.11](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.9.jpg)
-- [details](Schematics_2.11/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v9%3D2.11)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/27)
 
 ***
@@ -127,7 +127,7 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ## 2.1.7 + 2.1.7.1
 ![ex 2.6](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.7.jpg)
-- [details](Schematics_2.6/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v7%3D2.6)
 - [issue 2.6](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/12)
 - [issue 2.6.1](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/49)
 
@@ -141,7 +141,7 @@ You will first need to identify your board/layout. If you don't find your board 
 
 #### 2.3.1 (todo)
 ![ex 2.7](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.3.1.jpg)
-- [details](Schematics_2.7/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_3%3DGD32E230/v1%3D2.7)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/16)
 
 ***
@@ -155,12 +155,12 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ## 2.4.1 (MM32SPIN05PF = 32 kB)
 ![ex 2.8](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.4.1.jpg)
-- [details](Schematics_2.8/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_4%3DMM32SPIN0X/v1%3D2.8)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/22)
 
 ## 2.4.3 (MM32SPIN06PF = 64 kB)
 ![ex 2.21](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.4.3.jpg)
-- [details](Schematics_2.21/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_4%3DMM32SPIN0X/v3%3D2.21)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/61)
 
 
@@ -184,12 +184,12 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ## 2.1.4
 ![ex 2.3](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.4.jpg)
-- [details](Schematics_2.3/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v4%3D2.3)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/20)
 
 ## 2.1.18
 ![ex 2.20](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.18.jpg)
-- [details](Schematics_2.20/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v18%3D2.20)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/58)
 
 ***
@@ -201,12 +201,12 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ## 2.1.15
 ![ex 2.16](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.15.jpg)
-- [details](Schematics_2.17/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v15%3D2.17)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/44)
 
 ## 2.1.17
 ![ex 2.19](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.17.jpg)
-- [details](Schematics_2.19/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v17%3D2.19)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/52)
 
 ***
