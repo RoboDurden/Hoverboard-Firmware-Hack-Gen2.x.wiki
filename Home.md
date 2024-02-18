@@ -22,14 +22,14 @@ You will first need to identify your board/layout. If you don't find your board 
 ## 2.1.1
 ![ex 2.0](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.1.jpg)
 - [pin configuration](pins_2.0.md)
-- [details](target_1=GD32F130/v1=2.0/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v1%3D2.0)
 
 ## 2.1.2
 ![ex 2.1](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.2.jpg)
 
 ## 2.1.8
 ![ex 2.10](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.8.jpg)
-- [details](Schematics_2.10/)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v8%3D2.10)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/25)
 
 ## 2.1.11
