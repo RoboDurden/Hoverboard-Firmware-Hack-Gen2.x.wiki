@@ -25,53 +25,6 @@
 * [Remote UART BUS](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-Methods#Remote-UART-Bus)
 * [Remote CRSF](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-Methods#Remote-CRSF)
 
-**Layout MCUs**
-
-<details>
-  <summary><b>LKS32MC088</b></summary>
-</details>
-<details>
-  <summary><b>MM32SPIN06PF </b></summary>
-</details>
-<details>
-  <summary><b>
-MM32SPIN05PF 2.8
-</b></summary>
-  <li><a href="https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/MM32SPIN05PF%E2%80%90Layout-2.8">Layout 2.8.0</a></li>
-  <li><a href="https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/59">Layout 2.8.1</a></li></details>
-<details>
-  <summary> <b>GD32F130C8</b> </summary>
-    <li>Layout 2.0</li>
-  <li>Layout 2.3</li>
-  <li>Layout 2.4</li>
-  <li>Layout 2.10</li>
-  <li>Layout 2.11 (C8T6)</li>
-  <li>Layout 2.12</li>
-  <li>Layout 2.13 (C8T6)</li>
-  <li>Layout 2.15 (C8T6)</li>
-  <li>Layout 2.16 (C8T6)</li>
-  <li>Layout 2.18</li>
-</details>
-<details>
-  <summary><b>GD32F130C6</b></summary>
-   <li>Layout 2.5</li>
-  <li>Layout 2.6.1 (C6T6)</li>
-  <li>Layout 2.14 (C6T6)</li>
-  <li>Layout 2.17 (C6T6)</li>
-  <li>Layout 2.19 (C6T6)</li>
-</details>
-<details>
-  <summary><b>GD32F130K8</b></summary>
-  <li>Layout 2.2</li>
-</details>
-<details>
-  <summary><b>GD32E230C8T6</b></summary>
-  <li>Layout 2.7</li>
-</details>
-<details>
-  <summary><b>GD32F103C6T6</b></summary>
-  <li>Layout 2.9</li>
-</details>
 
 **Submit New Layout**
 
