@@ -175,7 +175,7 @@ You will first need to identify your board/layout. If you don't find your board 
 ![one gate driver chip](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/09600ca7-071a-4558-970a-29b61e571533)
 
 <details>
-  <summary>Click to expand 4 boards</summary>
+  <summary>Click to expand 5 boards</summary>
 ***
 
 ![GD32F130C8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/97e32b47-8592-4fee-a6cf-163bebd99431)
@@ -212,7 +212,7 @@ You will first need to identify your board/layout. If you don't find your board 
 ***
 </details>
 
-![GD32F130C6](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/86aa7962-e1db-4910-b2c2-9512ddfbe28e)
+![MM32SPIN25](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/f8e8f6f2-8afd-4ce8-83ef-003a08edc0f3)
 <details>
   <summary>MM32SPIN25 (32kB) = 1 board</summary>
 
