@@ -14,14 +14,14 @@ By default the MM32SPIN05PF mcu is not included as a built in target with PYOCD.
 * This will list all the installed CMSIS Device packs
 
 ### Erasing MM32spin05pf board
-1. Connect chip mcu NREST pin to ground
+1. Connect chip mcu NREST pin to ground (not all mcu require shorting NREST to ground try first without it)
      * If using a St Link V2 don't connect the nrst to stlink because the rst on stlink v2 is for stm8 only
 2. ```pyocd erase -t mm32spin05pf --chip```
 3. Quickly disconnect NREST from ground
     * If you see "Timed out waiting for core to halt after reset (state is RESET) [cortex_m]" you didn't pull the NREST to ground connection quick enough.
 
 ### Flashing MM32spin05pf board
-1. Connect chip mcu NREST pin to ground
+1. Connect chip mcu NREST pin to ground (not all mcu require shorting NREST to ground try first without it)
      * If using a St Link V2 don't connect the nrst to stlink because the rst on stlink v2 is for stm8 only
 2. ```pyocd flash -t mm32spin05pf c:\blink.hex``` 
       * ```pyocd flash -t mm32spin05pf file location```
