@@ -49,4 +49,3 @@ C:\Users\x>pyocd erase -t mm32spin05pf --chip
 0005375 I Erasing chip... [eraser]
 0006575 I Chip erase complete [eraser]
 ```
-
