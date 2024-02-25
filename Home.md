@@ -212,6 +212,18 @@ You will first need to identify your board/layout. If you don't find your board 
 ***
 </details>
 
+![GD32F130C6](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/86aa7962-e1db-4910-b2c2-9512ddfbe28e)
+<details>
+  <summary>MM32SPIN25 (32kB) = 1 board</summary>
+
+## 2.6.1
+![2.6.1](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.6.1.jpg)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_6%3DMM32SPIN25/v1)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/68)
+
+***
+</details>
+
 
 </details>
 
