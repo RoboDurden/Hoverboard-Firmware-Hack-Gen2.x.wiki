@@ -34,6 +34,8 @@ GND | | GND
 * It is important never connect the battery when serial line is connected, because you can create a short circuit with the mosfets, power the board from CP2102 internal 3.3v source is enough (100ma)
 * Make sure the usb to serial adapter is 3.3v not 5v(and also not +-15v!), or at least have a series resistor, otherwise it will not work I tried
 
+video toturial of soldering: https://youtu.be/rUMzHYvKoW4
+
 ## Example
 The example soldering job is definitely not the best but it did work
 
