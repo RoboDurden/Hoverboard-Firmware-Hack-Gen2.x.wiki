@@ -1,4 +1,4 @@
-**[Home](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki)**
+**[Home](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki)** ([old home](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/old-README---project-page))
 
 **SWD Flashers**
 * St Link V2
