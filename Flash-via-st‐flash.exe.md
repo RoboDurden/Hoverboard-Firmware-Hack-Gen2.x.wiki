@@ -1,4 +1,4 @@
-(Only runs on Windows)
+(Only runs on Windows. And new boards might need unlocking with `StLink Utilities` first.)
 
 ## Download
 
