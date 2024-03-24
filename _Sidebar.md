@@ -14,6 +14,7 @@
 * [Flash via PYocd](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-PYocd)
 * [Flash via StLink Utilities](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-StLink-Utilities)
 * [Flash via Stm32 Cube Programmer](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-Stm32-Cube-Programmer)
+* [Flash via st-flash.exe](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-st%E2%80%90flash.exe)
 
 **[Serial Flashing](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Serial-flashing-method)**
 
