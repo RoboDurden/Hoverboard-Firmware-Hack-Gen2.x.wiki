@@ -180,7 +180,7 @@ You will first need to identify your board/layout. If you don't find your board 
 ![one gate driver chip](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/09600ca7-071a-4558-970a-29b61e571533)
 
 <details>
-  <summary>Click to expand 5 boards</summary>
+  <summary>Click to expand 6 boards</summary>
 ***
 
 ![GD32F130C8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/97e32b47-8592-4fee-a6cf-163bebd99431)
