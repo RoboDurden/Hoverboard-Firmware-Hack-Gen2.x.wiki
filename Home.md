@@ -100,13 +100,13 @@ You will first need to identify your board/layout. If you don't find your board 
 ## Three Gate Driver Chips:
 ![three gate driver chips](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/a8ac42d6-7de3-407f-a271-d56bc8b8529a)
 <details>
-  <summary>Click to expand 6 boards</summary>
+  <summary>Click to expand 7 boards</summary>
 
 ***
 
 ![GD32F130C8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/97e32b47-8592-4fee-a6cf-163bebd99431)
 <details>
-  <summary>GD32F130C8 (64kB) = 3 boards</summary>
+  <summary>GD32F130C8 (64kB) = 4 boards</summary>
 
 ## 2.1.3 (K8 = 32 pin MCU package)
 ![ex 2.2](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.3.jpg)
@@ -122,6 +122,12 @@ You will first need to identify your board/layout. If you don't find your board 
 ![ex 2.11](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.9.jpg)
 - [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v9%3D2.11)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/27)
+
+## 2.1.21 (todo)
+![v21](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.21.jpg)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v21)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/91)
+
 
 ***
 </details>
