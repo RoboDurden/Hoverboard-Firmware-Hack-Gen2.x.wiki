@@ -95,7 +95,7 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ![MM32SPIN06](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/9c5263ba-f7d6-46e8-9c4c-65e1f1cd3eba)
 <details>
-  <summary>MM32SPIN05/06 = 1 boards</summary>
+  <summary>MM32SPIN05/06 = 1 board</summary>
 
 ## 2.4.5 (MM32SPIN05PF = 32 kB)
 ![v5](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.4.5.jpg)
