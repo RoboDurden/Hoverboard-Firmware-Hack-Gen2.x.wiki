@@ -186,7 +186,7 @@ You will first need to identify your board/layout. If you don't find your board 
 ## 2.4.2 (MM32SPIN05PF = 32 kB)
 ![ex 2.8.1](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.4.2.jpg)
 - [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_4%3DMM32SPIN0X/v2%3D2.8.1)
-- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/22)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/59)
 
 ## 2.4.3 (MM32SPIN06PF = 64 kB)
 ![ex 2.21](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.4.3.jpg)
@@ -261,5 +261,3 @@ You will first need to identify your board/layout. If you don't find your board 
 
 
 </details>
-
-
