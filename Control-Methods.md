@@ -4,7 +4,7 @@
 
 # Remote UART
 #define REMOTE_UART 
-* This will allow you to us a Aduino Nano or ESP32 and uart on 19200 baud rate to control your motor.
+* This lets you use an Arduino Nano or ESP32 with UART at a 19200 baud rate to control your motor. You can also use the [Hoverboard-Firmware-Hack-Joystick-Controller](https://github.com/hoverboardhavoc/Hoverboard-Firmware-Hack-Joystick-Controller) to drive the motor from a joystick on a Mac or Linux computer (including a Raspberry Pi).
 
 # Remote UART Bus
 #define REMOTE_UARTBUS 
