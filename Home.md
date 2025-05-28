@@ -12,7 +12,7 @@ You will first need to identify your board/layout. If you don't find your board 
 
 
 <details>
-  <summary>Click to expand 10 boards</summary>
+  <summary>Click to expand 11 boards</summary>
 
 ***
 ![GD32F130C8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/97e32b47-8592-4fee-a6cf-163bebd99431)
@@ -57,7 +57,7 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ![GD32F130C6](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/86aa7962-e1db-4910-b2c2-9512ddfbe28e)
 <details>
-  <summary>GD32F130C6 (32kB) = 2 boards</summary>
+  <summary>GD32F130C6 (32kB) = 3 boards</summary>
 
 ## 2.1.6 (todo)
 ![ex 2.4](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.6.jpg)
@@ -67,6 +67,11 @@ You will first need to identify your board/layout. If you don't find your board 
 ![ex 2.14](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.12.jpg)
 - [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v12%3D2.14)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/36)
+
+# 2.1.22
+![v22](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.2.jpg)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v22)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/111)
 
 ***
 </details>
