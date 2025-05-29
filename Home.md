@@ -12,7 +12,7 @@ You will first need to identify your board/layout. If you don't find your board 
 
 
 <details>
-  <summary>Click to expand 12 boards</summary>
+  <summary>Click to expand 13 boards</summary>
 
 ***
 ![GD32F130C8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/97e32b47-8592-4fee-a6cf-163bebd99431)
@@ -73,7 +73,7 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ![STM32F103](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/ec0fa608-00c8-49a1-a30f-429be0b7a8ce)
 <details>
-  <summary>GD32F103 or STM32F103 = 3 boards</summary>
+  <summary>GD32F103 or STM32F103 = 4 boards</summary>
 
 ## 2.2.1 (todo)
 ![ex 2.9](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.2.1.jpg)
@@ -89,6 +89,11 @@ You will first need to identify your board/layout. If you don't find your board 
 ![2.2.3](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.2.3.jpg)
 - [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_2%3DGD32F103/v3)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/84)
+
+## 2.2.5
+![2.2.5](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.2.5.jpg)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_2%3DGD32F103/v5)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/113)
 
 ***
 </details>
