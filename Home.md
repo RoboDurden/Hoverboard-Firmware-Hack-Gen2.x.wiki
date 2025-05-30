@@ -107,7 +107,7 @@ You will first need to identify your board/layout. If you don't find your board 
 ## Three Gate Driver Chips:
 ![three gate driver chips](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/a8ac42d6-7de3-407f-a271-d56bc8b8529a)
 <details>
-  <summary>Click to expand 11 boards</summary>
+  <summary>Click to expand 12 boards</summary>
 
 ***
 
@@ -167,6 +167,18 @@ You will first need to identify your board/layout. If you don't find your board 
 ![ex 2.7](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.3.1.jpg)
 - [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_3%3DGD32E230/v1%3D2.7)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/16)
+
+***
+</details>
+
+![STM32F103](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/ec0fa608-00c8-49a1-a30f-429be0b7a8ce)
+<details>
+  <summary>STM32F103 or Geehy APM32F103CBT6 = 1 boards</summary>
+
+## 2.2.4 (XIAOMI Mijia M365 board)
+![2.2.4](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.2.4.jpg)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_2%3DGD32F103/v4)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/97)
 
 ***
 </details>
