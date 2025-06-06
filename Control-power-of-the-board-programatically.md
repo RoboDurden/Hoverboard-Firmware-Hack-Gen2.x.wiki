@@ -6,6 +6,9 @@ this is the simplified schematic of the power section of the board
 
 ![hoverboard-power](https://github.com/user-attachments/assets/ba7a15fb-5c22-4db2-ac33-437606a5482d)
 
+2 boards with one switch:
+![449219056-dcf01de1-02f8-45ca-962a-65c1f09a12dc](https://github.com/user-attachments/assets/6dcfaef1-6cef-443e-aea9-c803eed6acdb)
+
 the button connector have 2 pins, one is connected to the 42V through a high value resistor, other one goes into the power control circuit
 
 you can identify them by using a multimeter, connect one probe to gnd, other to one of the button connector pin, one will have 42v on it other have close to 0v
