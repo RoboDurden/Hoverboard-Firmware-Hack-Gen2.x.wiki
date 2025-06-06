@@ -25,6 +25,11 @@
 * [Remote UART](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-Methods#Remote-UART)
 * [Remote UART BUS](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-Methods#Remote-UART-Bus)
 * [Remote CRSF](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-Methods#Remote-CRSF)
+* [Remote ADC](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-Methods#Remote-ADC)
+
+
+[**Control power of the board programatically**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-power-of-the-board-programatically)
+
 
 
 **Submit New Layout**
