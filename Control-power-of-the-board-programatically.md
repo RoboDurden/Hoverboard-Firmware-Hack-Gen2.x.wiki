@@ -19,7 +19,7 @@ if you want to control the power by other means, first you need to disable the s
 
 mm32: `w latch 65535`
 
-gd32: `//#define CHECK_BUTTON`(https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x-GD32/blob/dbde6381dd2461cd99f70d692b243a3c9df0b6a0/HoverBoardGigaDevice/Inc/config.h#L62)
+gd32: uncomment `//#define DISABLE_BUTTON`(https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x-GD32/blob/dbde6381dd2461cd99f70d692b243a3c9df0b6a0/HoverBoardGigaDevice/Inc/config.h#L64)
 
 
 then you can connect a GPIO of your microcontroller of choice (3V3 and 5V is OK) to the button connector pin with low voltage (connect to the pin with high voltage can damage your microcontroller!)
