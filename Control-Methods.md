@@ -16,3 +16,15 @@
 
 # Remote CRSF
 #define REMOTE_CRSF // https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/26
+
+# Remote ADC
+#define REMOTE_ADC // https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/105
+![grafik](https://github.com/user-attachments/assets/42073631-c089-4c95-8446-e1c8bfebdcd0)
+- speed is PA2=TX and steer is PA3=RX of the masterslave header. 
+- Get 3.3V from the flash header, ams1117 3.3V regulator.
+- DO NOT use the 5V/15V pin of the masterslave header for the potentiometers !!!!!!!!!
+- SLAVE board has to be connected to the additional UART header, but 5V/15V coming from the masters masterslave header
+- For calibration, hold the on/off button until buzzer starts beeping.
+- Then release the button and leave the joystick (the two potentiometers) in neutral position.
+- When the startup melody returns for 2 seconds, push speed to max.
+- After another 5 seconds + 2 seconds melody: push speed to min. Then steer to max. Finally steer to min.
