@@ -32,7 +32,7 @@ To use the autodetect, you need to establish connection to the motherboard contr
 
 ## Flashing Firmware
 
-Download the prebuilt binary from
+Download the prebuilt binary from [BinariesToTest/](BinariesToTest/)
 * [hoverboard autodetect GD32F130 tx=PA2, rx=PA3](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/blob/main/BinariesToTest/hoverboard%20autodetect%20GD32F130%20tx%3DPA2%2C%20rx%3DPA3.bin)
 * [hoverboard autodetect GD32F130 tx=PB6, rx=PB7](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/blob/main/BinariesToTest/hoverboard%20autodetect%20GD32F130%20tx%3DPB6%2C%20rx%3DPB7.bin)
 
