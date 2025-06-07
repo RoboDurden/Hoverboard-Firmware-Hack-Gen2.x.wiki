@@ -9,15 +9,15 @@ if your board is not listed in the Wiki and you really want to use it, please fo
 
 To be able to use the autodetect feature you will need the below parts
 
-* A constant current power supply set to 24V2A
+* A constant current power supply set to 24V/2A or the 40V/1.5A hoverboard charger
 * All the electronics from the hoverboard you would want to use except the battery
 * A SWD programmer
-* A ESP32
-* A PC with serial terminal software
+* A ESP/Arduino module
+* A PC with serial terminal software (Putty/Arduino Serial Monitor)
 
 ## Identifying The MCU and SWD Connector
 
-Only GD32f series is supported by autodetect, if you have new mcu please start a new issue with name of the MCU and pictures
+Only GD32F/GD32E series is supported by autodetect, if you have new mcu please start a new issue with name of the MCU and pictures
 
 SWD connector is typically located near the mcu with 4 pins which is 3V3 GND SWDIO SWCLK (order will vary), some contain a 5th pin NSRST.
 
@@ -32,10 +32,9 @@ To use the autodetect, you need to establish connection to the motherboard contr
 
 ## Flashing Firmware
 
-Download the prebuilt binary 
+Download the prebuilt binary from
 * [hoverboard autodetect GD32F130 tx=PA2, rx=PA3](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/blob/main/BinariesToTest/hoverboard%20autodetect%20GD32F130%20tx%3DPA2%2C%20rx%3DPA3.bin)
 * [hoverboard autodetect GD32F130 tx=PB6, rx=PB7](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/blob/main/BinariesToTest/hoverboard%20autodetect%20GD32F130%20tx%3DPB6%2C%20rx%3DPB7.bin)
-* [hoverboard autodetect STM32F103/GD32F103 tx=PB6, rx=PB7](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/blob/main/BinariesToTest/hoverboard%20autodetect%20STM32F103%20tx%3DPB6%2C%20rx%3DPB7.bin)
 
 Installation method please see [SWD flashing](example.com)
 
