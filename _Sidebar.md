@@ -30,6 +30,7 @@
 
 [**Control power of the board programatically**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-power-of-the-board-programatically)
 
+[**Tips for programming, debugging and flashing**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Tips-for-programming,-debugging-and-flashing)
 
 
 **Submit New Layout**
