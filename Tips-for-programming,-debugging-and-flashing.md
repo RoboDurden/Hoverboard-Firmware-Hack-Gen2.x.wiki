@@ -1,4 +1,4 @@
-# navigating in the Keil IDE
+# Navigating in the Keil IDE
 * F12 is great to jump to the declaration/definition of a function or variable
 * Ctrl+Shift+F does the opposite: search for all occurrences in the project file.
 
@@ -18,4 +18,4 @@
 ![grafik](https://github.com/user-attachments/assets/2d09e998-4063-42bc-a31a-cdd462bcc1ae)
 
 # flashing problems
-* on Windows, auto-flash.bat still works great when Keil F8 will not. Turn of board, start auto-flash.bat, turn on board !
+* on Windows, auto-flash.bat still works great when Keil F8 will not: Turn off board, start auto-flash.bat, turn on board !
