@@ -1,5 +1,6 @@
 # Download Keil
 # Install Keil
+After downloading the 1GB of the latest Keil version and following the instructions to obtain the community license https://www.keil.arm.com/mdk-community/ , you no longer have the 32kB limit. 32F103 (target 2) autodetect will need more than 32 kB..
 ## Adding Board
 ### Adding MM32spin05pf board
 By default the MM32SPIN05PF mcu is not included as a built in packs with KEIL. Don’t be worried though adding the board is easy, as someone else has already built the necessary files.
@@ -34,5 +35,9 @@ By default the MM32SPIN05PF mcu is not included as a built in packs with KEIL. D
 ![Screenshot 2024-01-25 6 51 13 PM](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/60077676/84860d83-5004-4c45-9ec7-b2f72eb8bfa1)
 ## Opening Project
 ## Compile Project
+Hit F7 :-)
 ## Flashing
+Hit F8 :-)
 ## Debugging
+
+
