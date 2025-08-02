@@ -70,8 +70,19 @@ The example soldering job is definitely not the best but it did work
 
 After flashing, BOOT0 need to be connected to GND to boot normally again, or it will always boot to bootloader
 
+## GD32E230
 
+connecting to GD32 boards might work better with free "GD32 All In One Programmer" from https://www.gd32mcu.com/en/download/7
 
+GD32E230 does not need nor have a Boot1 pin. To disconnect Boot0 from GND, gently pull the mcu pin upwards while heating the pin.
+
+Fix the thin wires with a small piece of heat-gun glue that you put in place with a twezzer and melt with the soldering iron..
+
+Glue another female dupont header to the 4pin flash header that you solder the thin wires to:
+
+![serial flashing](https://github.com/user-attachments/assets/c4d50a36-730b-4aeb-966a-c09170e51152)
+
+Warning: Gen2.3.3 seems to have a permanent lock from hoverboard manufacturer that can not be unlocked at all - you need to replace with a new GD32E230C8T6 (a GD32F130C8T6 might also work (only pin 1 has different usage VDD / VBAT)
 
 
 
