@@ -78,6 +78,8 @@ GD32E230 does not need nor have a Boot1 pin. To disconnect Boot0 from GND, gentl
 
 Fix the thin wires with a small piece of heat-gun glue that you put in place with a twezzer and melt with the soldering iron..
 
+Beware that the SOT8 mosfet drivers have different pinouts. Check with multimeter diode-tester from PA9/PA10 to the (1 kOhm) resistors of the SOT8 inputs.
+
 Glue another female dupont header to the 4pin flash header that you solder the thin wires to:
 
 ![serial flashing](https://github.com/user-attachments/assets/c4d50a36-730b-4aeb-966a-c09170e51152)
