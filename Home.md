@@ -178,7 +178,7 @@ You will first need to identify your board/layout. If you don't find your board 
 - [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_3%3DGD32E230/v2)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/125)
 
-#### 2.3.3 WARNING: mcu seems to have a permanent lock from hoverboard manufacturer that can not be unlocked at all - you need to replace mcu :-(
+#### 2.3.3 WARNING: it seems you can only program with serial connection to PA9/PA10 with Boot0 cut and pulled to 3.3V
 ![2.3.3](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.3.3.jpg)
 - [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_3%3DGD32E230/v3)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/127)
