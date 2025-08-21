@@ -23,10 +23,13 @@ SWD connector is typically located near the mcu with 4 pins which is 3V3 GND SWD
 
 ![image](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/142502122/719c9176-37b8-4d69-9dcf-7430c05ea2c8)
 
+## User Interface over ST-Link
 
-## Serial Port
+https://youtu.be/VaCOnroVCrQ
 
-To use the autodetect, you need to establish connection to the motherboard controller, so you will need to find at least one serial port, all known gen2.x boards use serial0(tx=pa2 rx=pa3) for comms masterslave (this is usually the 4 pin cable between the master and slave boards), as it is very easily accessible we will use it for connecting our ESP to.
+## or Serial Port
+
+To use the autodetect, you need to establish connection to the motherboard controller, so if not over St-Link, you will need to find at least one serial port, all known gen2.x boards use serial0(tx=pa2 rx=pa3) for comms masterslave (this is usually the 4 pin cable between the master and slave boards), as it is very easily accessible we will use it for connecting our ESP to.
 
 **The VCC on comms masterslave connector is 12/15v, do not connect it to the ESP! You will fry your ESP.**
 
