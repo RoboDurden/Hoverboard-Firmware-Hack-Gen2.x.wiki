@@ -32,6 +32,7 @@
 
 [**Tips for programming, debugging and flashing**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Tips-for-programming,-debugging-and-flashing)
 
+[**Tips for programming, debugging and flashing**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Troubleshooting:-motor-not-spinning)
 
 **Submit New Layout**
 
