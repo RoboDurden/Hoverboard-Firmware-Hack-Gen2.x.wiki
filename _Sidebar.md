@@ -27,12 +27,11 @@
 * [Remote CRSF](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-Methods#Remote-CRSF)
 * [Remote ADC](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-Methods#Remote-ADC)
 
-
-[**Control power of the board programatically**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-power-of-the-board-programatically)
-
 [**Tips for programming, debugging and flashing**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Tips-for-programming,-debugging-and-flashing)
 
 [**Troubleshooting: motor not spinning**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Troubleshooting:-motor-not-spinning)
+
+[**Control power of the board programatically**](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Control-power-of-the-board-programatically)
 
 **Submit New Layout**
 
