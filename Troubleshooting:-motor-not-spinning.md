@@ -50,7 +50,7 @@ bldc_outputFilterPwm
 * Check with testspeed.ino that you receive feedback from hoverboard every 100ms: iSpeedL, iOdomL, etc.
 * Run Autodetect binary with the serial port you intend to use and check with Autodetect.ino or a cheap USB-Uart-dongle the incomming readable ascii data and see if the user interface responst to sending keys.
 * Check RemoteUart.c:RemoteCallback() is called while sending data from ESP/Arduino. Do this by monitoring `iReceivePos`, setting a F9 breakpoint or `DEBUG_LedSet(SET,0)`
-*If connecting to PA2/PA3 (mostly the masterslave header), these pins are not 5V tolerant. You might have killed the rx pin with 5V.
+* If connecting to PA2/PA3 (mostly the masterslave header), these pins are not 5V tolerant. You might have killed the rx pin with 5V.
 add `iBug = digitalRead(PA3);`  before main.c:`if (millis() < iTimeNextLoop)` and monitor with StmStudio/McuViewer or `DEBUG_LedSet(digitalRead(PA3),0)`
 
 ## if RemoteUart works but RemoteUartBus doesn't
