@@ -10,7 +10,7 @@ This setup works by sending commands to additional COMM pins of the master, whic
 The ESP32 (or other device) communicates on a COMM port labelled B6 and B7.
 
 For a reference connection:
-<img width="1488" height="1982" alt="image" src="https://github.com/user-attachments/assets/3cd6a16d-2a04-4292-b9e5-284c3a21bece" />
+<img alt="image" src="https://github.com/user-attachments/assets/3cd6a16d-2a04-4292-b9e5-284c3a21bece" />
 
 
 # Remote UART Bus
