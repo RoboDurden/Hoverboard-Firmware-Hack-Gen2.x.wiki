@@ -6,6 +6,13 @@
 #define REMOTE_UART 
 * This lets you use an Arduino Nano or ESP32 with UART at a 19200 baud rate to control your motor. You can also use the [Hoverboard-Firmware-Hack-Joystick-Controller](https://github.com/hoverboardhavoc/Hoverboard-Firmware-Hack-Joystick-Controller) to drive the motor from a joystick on a Mac or Linux computer (including a Raspberry Pi).
 
+This setup works by sending commands to additional COMM pins of the master, which then relays the messages to the slave. The original 4 pin connection is used for the inter-communication.
+The ESP32 (or other device) communicates on a COMM port labelled B6 and B7.
+
+For a reference connection:
+<img width="1488" height="1982" alt="image" src="https://github.com/user-attachments/assets/3cd6a16d-2a04-4292-b9e5-284c3a21bece" />
+
+
 # Remote UART Bus
 #define REMOTE_UARTBUS 
 * Similar to Remote UART, but you can simolatinously control multiple motors with an Arduino Nano or ESP32 using the 19200 baud rate. This method requires the use of diodes on the TX line of each motherboard. This prevents the communication from the 1 hoverboard motherboard to the other, and forces the TX line to only go to the Remote UART device.
