@@ -1,6 +1,6 @@
 ## Download
 
-It is very annoying to download anything from [st official website](https://www.st.com/en/development-tools/stsw-link004.html#get-software), so please download it from [here](https://stm32-st-link-utility.software.informer.com/download/) it is verified to work.
+If it is annoying for you to download anything from [st official website](https://www.st.com/en/development-tools/stsw-link004.html#get-software), you may want to download it from [here](https://stm32-st-link-utility.software.informer.com/download/).
 
 ## Driver
 
