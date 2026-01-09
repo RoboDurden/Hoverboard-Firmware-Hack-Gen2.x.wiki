@@ -112,7 +112,7 @@ You will first need to identify your board/layout. If you don't find your board 
 ## Three Gate Driver Chips:
 ![three gate driver chips](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/a8ac42d6-7de3-407f-a271-d56bc8b8529a)
 <details>
-  <summary>Click to expand 16 boards</summary>
+  <summary>Click to expand 19 boards</summary>
 
 ***
 
@@ -235,6 +235,31 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ***
 </details>
+
+
+![LKS32](https://github.com/user-attachments/assets/49fda29d-3267-4caa-90b9-af56ced00bfe)
+<details>
+  <summary>LKS32 = 3 boards</summary>
+
+## 2.5.1 (LKS32MCR11C6T8M)
+![2.5.1](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.5.1.jpg)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_5%3DLKS32/v1)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/29)
+
+## 2.5.2 (LKS32MC081C8T8)
+![2.5.2](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.5.2.jpg)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_5%3DLKS32/v2)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/55)
+
+
+## 2.5.3 (LKS32MCR11C6T8M)
+![2.5.3](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.5.3.jpg)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_5%3DLKS32/v3)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/140)
+
+***
+</details>
+
 
 </details>
 
