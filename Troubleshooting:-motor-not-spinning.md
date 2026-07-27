@@ -61,3 +61,6 @@ RemoteUartBus is more tricky as it only sends feedback data to ESP/Arudino when 
 * Be sure to have flashed firmwares with the correct slave ids.
 * Again debug for incoming data with StmStudio, VisualCode or `DEBUG_LedSet`
 
+## if RemoteDummy works but RemoteUart doesn't
+
+On some Bluetooth-enabled hoverboards, certain parameters can be viewed or modified using an Android app. When the Bluetooth module is not connected to a phone, its Tx pin remains in a high state (indicating no transmission). This ist mostly USART0 with TX/RX = PB6/PB7, so a ESP32/Arduino connected might not work properly. 
