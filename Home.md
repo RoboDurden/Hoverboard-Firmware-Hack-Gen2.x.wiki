@@ -52,6 +52,18 @@ You will first need to identify your board/layout. If you don't find your board 
 - [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_1%3DGD32F130/v16%3D2.18)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/40)
 
+## two-sys_V1.4
+Master top
+<img width="3544" height="1544" alt="two-sys_V1 4_master_top" src="https://github.com/user-attachments/assets/83900253-305f-4fbe-9006-c2362551c86f" />
+Slave top
+<img width="3256" height="1384" alt="two-sys_V1 4_slave_top" src="https://github.com/user-attachments/assets/a90f39f8-7182-4f21-8298-4189ce151a94" />
+Master bottom
+<img width="3696" height="1568" alt="two-sys_V1 4_master_bottom" src="https://github.com/user-attachments/assets/c1ad8349-e24e-4a9f-a23f-c3c3a5f24279" />
+Slave bottom
+<img width="3680" height="1544" alt="two-sys_V1 4_slave_bottom" src="https://github.com/user-attachments/assets/a5f3e803-057a-4162-ac89-c677cf1d866a" />
+Pinouts
+<img width="4080" height="3072" alt="two-sys_V1 4_" src="https://github.com/user-attachments/assets/7019e4d0-586b-4a75-ba8a-f67d86e169f2" />
+
 
 ***
 </details>
