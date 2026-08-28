@@ -119,7 +119,7 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ![GD32F130C8](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/97e32b47-8592-4fee-a6cf-163bebd99431)
 <details>
-  <summary>GD32F130C8 (64kB) = 9 boards</summary>
+  <summary>GD32F130C8 (64kB) = 10 boards</summary>
 
 ## 2.1.3 (K8 = 32 pin MCU package)
 ![ex 2.2](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.1.3.jpg)
