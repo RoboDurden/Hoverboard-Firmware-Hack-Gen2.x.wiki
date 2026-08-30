@@ -205,7 +205,7 @@ You will first need to identify your board/layout. If you don't find your board 
 
 #### 2.3.1 (todo)
 ![ex 2.7](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.3.1.jpg)
-- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_3%3DGD32E230/v1%3D2.7)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_3%3DGD32E230/v1_(ex2.7))
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/16)
 
 #### 2.3.2
