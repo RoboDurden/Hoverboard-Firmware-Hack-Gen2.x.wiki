@@ -15,6 +15,7 @@
 * [Flash via StLink Utilities](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-StLink-Utilities)
 * [Flash via Stm32 Cube Programmer](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-Stm32-Cube-Programmer)
 * [Flash via st-flash.exe](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Flash-via-st%E2%80%90flash.exe)
+* [Flash via PlatformIO] (https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/PlatformIO-in-Visual-Studio-Code-%E2%80%90-Build,-Flash-and-Autodetect-with-RTT)
 
 **[Serial Flashing](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/wiki/Serial-flashing-method)**
 
