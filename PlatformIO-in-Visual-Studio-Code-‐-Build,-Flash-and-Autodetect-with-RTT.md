@@ -1,4 +1,4 @@
-Use a dirt cheap ST Link V2
+Use a dirt cheap ST Link V2 with SHORT cables.
 Install Visual Studio Code (I did this all on Linux Mint)
 Install PlatformIO as an extension.
 Install the suggested packages that pop up in the right corner of vs code.
@@ -25,21 +25,21 @@ Click RTT Console. This will connect to the autodetect terminal.
 If RTT isn't working, try this or ask Chatgpt.
 maybe openocd isn't found in the directory. Change the path to the correct one.
 
-`Import("env")`
+Import("env")
 
-`env.AddCustomTarget(`
-    `"RTT Start",`
-    `None,`
-    `"$PROJECT_PACKAGES_DIR/tool-openocd-gd32/bin/openocd"`
-    `" -f interface/stlink.cfg"`
-    `" -f target/stm32f1x.cfg"`
-    `" -c \"adapter speed 100\""`
-    `" -c init"`
-    `" -c \"rtt setup 0x20000000 0x10000 \\\"SEGGER RTT\\\"\""`
-    `" -c \"rtt polling_interval 100\""`
-    `" -c \"rtt start\""`
-    `" -c \"rtt server start 9090 0\""`
-`)`
+env.AddCustomTarget(
+    "RTT Start",
+    None,
+    "$PROJECT_PACKAGES_DIR/tool-openocd-gd32/bin/openocd"
+    " -f interface/stlink.cfg"
+    " -f target/stm32f1x.cfg"
+    " -c \"adapter speed 100\""
+    " -c init"
+    " -c \"rtt setup 0x20000000 0x10000 \\\"SEGGER RTT\\\"\""
+    " -c \"rtt polling_interval 100\""
+    " -c \"rtt start\""
+    " -c \"rtt server start 9090 0\""
+)
 
 If something went wrong and it isn't responding try to close (kill terminal, the trash bin icon in the terminal) both rtt terminals.
 If there is no output of RTT Console, try to hit q. Maybe it is waiting but the output was send to nowhere.
