@@ -1,4 +1,13 @@
 Use a dirt cheap ST Link V2 with SHORT cables.
+
+# Preparations
+Find 4 holes in series (unequipped header) next to the big chip.
+One should be marked differently. This is 3.3v. Find GND with a multimeter.
+Good luck with dio and clk. Try it out. (Please edit this if you know how to figure it out)
+Solder a 2.54mm breakaway header to connect the pins from top.
+Connect the ST Link V2 with SHORT cables to the board.
+Use the Charger that came with the hoverboard.
+
 # Install Visual Studio Code (I did this all on Linux Mint, should be the same on Windows)
 
 Install PlatformIO as an extension.
