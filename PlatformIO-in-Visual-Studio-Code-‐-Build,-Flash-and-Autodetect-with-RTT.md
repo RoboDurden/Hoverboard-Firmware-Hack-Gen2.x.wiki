@@ -48,6 +48,7 @@ maybe openocd isn't found in the directory. Change the path to the correct one.
     " -c \"rtt start\""
     " -c \"rtt server start 9090 0\""
 )
+```
 
 If something went wrong and it isn't responding try to close (kill terminal, the trash bin icon in the terminal) both rtt terminals.
 If there is no output of RTT Console, try to hit q. Maybe it is waiting but the output was send to nowhere.
