@@ -25,7 +25,7 @@ Click RTT Console. This will connect to the autodetect terminal.
 If RTT isn't working, try this or ask Chatgpt.
 maybe openocd isn't found in the directory. Change the path to the correct one.
 
-Import("env")
+> Import("env")
 
 env.AddCustomTarget(
     "RTT Start",
