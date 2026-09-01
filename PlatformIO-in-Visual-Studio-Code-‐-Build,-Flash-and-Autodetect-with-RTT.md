@@ -19,6 +19,8 @@ enable //#define REMOTE_AUTODETECT in config.h
 enable //#define RTT_REMOTE
 
 watch the tutorials how to autodetect.
+I like this one, with timestamp, directly to the Terminal with RTT:
+https://youtu.be/X7bpMX8tCE8?t=90
 
 Click the icon of platformIO again on the left side of vs code.
 
