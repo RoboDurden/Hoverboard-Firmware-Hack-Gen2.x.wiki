@@ -1,5 +1,5 @@
 Use a dirt cheap ST Link V2 with SHORT cables.
-# Install Visual Studio Code (I did this all on Linux Mint)
+# Install Visual Studio Code (I did this all on Linux Mint, should be the same on Windows)
 
 Install PlatformIO as an extension.
 
