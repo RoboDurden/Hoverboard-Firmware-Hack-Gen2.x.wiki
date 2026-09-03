@@ -113,7 +113,7 @@ You will first need to identify your board/layout. If you don't find your board 
 ## Three Gate Driver Chips:
 ![three gate driver chips](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/a8ac42d6-7de3-407f-a271-d56bc8b8529a)
 <details>
-  <summary>Click to expand 25 boards</summary>
+  <summary>Click to expand 26 boards</summary>
 
 ***
 
@@ -242,7 +242,7 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ![MM32SPIN06](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/9c5263ba-f7d6-46e8-9c4c-65e1f1cd3eba)
 <details>
-  <summary>MM32SPIN05/06 = 4 boards</summary>
+  <summary>MM32SPIN05/06 = 5 boards</summary>
 
 ## 2.4.1 (MM32SPIN05PF = 32 kB)
 ![ex 2.8](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.4.1.jpg)
@@ -263,6 +263,11 @@ You will first need to identify your board/layout. If you don't find your board 
 ![v5](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.4.5.jpg)
 - [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_4%3DMM32SPIN0X/v5)
 - [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/99)
+
+## 2.4.6 (MM32SPIN05PF = 32 kB)
+![v5](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.4.6.jpg)
+- [details](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/tree/main/target_4%3DMM32SPIN0X/v6)
+- [issue](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/issues/164)
 
 ***
 </details>
