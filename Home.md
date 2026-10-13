@@ -74,7 +74,7 @@ You will first need to identify your board/layout. If you don't find your board 
 
 ![STM32F103](https://github.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/assets/12238841/ec0fa608-00c8-49a1-a30f-429be0b7a8ce)
 <details>
-  <summary>GD32F103 or STM32F103 = 5 boards</summary>
+  <summary>GD32F103 or STM32F103 = 6 boards</summary>
 
 ## 2.2.1
 ![ex 2.9](https://raw.githubusercontent.com/RoboDurden/Hoverboard-Firmware-Hack-Gen2.x/main/Overview/Gen2.2.1.jpg)
